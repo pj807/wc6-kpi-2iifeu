@@ -1,10 +1,10 @@
 {
  "date": "2026-11-28",
- "as_of": "Nov 28, 12:51pm ET",
+ "as_of": "Nov 28, 6:57pm ET",
  "yesterday": "2026-11-27",
  "ticket_holders": {
-  "total": 185,
-  "paid": 166,
+  "total": 186,
+  "paid": 167,
   "comps": 3,
   "brothers": 16,
   "new_yesterday": 8,
@@ -12,9 +12,9 @@
   "new_brothers_yesterday": 2
  },
  "summary": {
-  "headline": "8 new tickets yesterday (6 paid + 2 brothers; 185 total, 4 days to go)",
+  "headline": "8 new tickets yesterday (6 paid + 2 brothers; 186 total, 4 days to go)",
   "win": "“(WC6) - The Best Black Friday Gift Is FREE.” clicked at 6.1%, 1.5x the campaign average",
-  "watch": "promote texts not delivered 23.5% to date (33,845 of 144,308 texts not delivered), above 5%. Main cause: 21,223 of 33,845 (63%) blocked by GHL's Texas SMS safeguard."
+  "watch": "promote texts not delivered 23.5% to date (33,848 of 144,312 texts not delivered), above 5%. Main cause: 21,224 of 33,848 (63%) blocked by GHL's Texas SMS safeguard."
  },
  "promote": {
   "yesterday": {
@@ -40,23 +40,23 @@
   },
   "to_date": {
    "email": {
-    "sent": 802800,
+    "sent": 802881,
     "emails": 39,
     "whole": 39,
-    "rated": 802800,
-    "delivered": 792973,
-    "opened": 244462,
-    "clicked": 2180,
-    "unsub": 980,
-    "bounced": 4280,
-    "ghl_sent": 803593
+    "rated": 802881,
+    "delivered": 793059,
+    "opened": 245102,
+    "clicked": 2186,
+    "unsub": 986,
+    "bounced": 4282,
+    "ghl_sent": 803678
    },
    "sms": {
-    "sent": 144308,
-    "delivered": 109945,
-    "failed": 33845,
-    "optouts": 209,
-    "blocked_tx": 21223
+    "sent": 144312,
+    "delivered": 109975,
+    "failed": 33848,
+    "optouts": 212,
+    "blocked_tx": 21224
    }
   }
  },
@@ -89,7 +89,7 @@
     "whole": 21,
     "rated": 2804,
     "delivered": 2809,
-    "opened": 1224,
+    "opened": 1245,
     "clicked": 0,
     "unsub": 0,
     "bounced": 0,
@@ -97,7 +97,7 @@
    },
    "sms": {
     "sent": 1997,
-    "delivered": 1736,
+    "delivered": 1740,
     "failed": 245,
     "optouts": 1,
     "blocked_tx": 165
@@ -128,30 +128,30 @@
   },
   "to_date": {
    "email": {
-    "sent": 742,
+    "sent": 743,
     "emails": 5,
     "whole": 5,
-    "rated": 742,
-    "delivered": 747,
-    "opened": 306,
-    "clicked": 30,
+    "rated": 743,
+    "delivered": 748,
+    "opened": 315,
+    "clicked": 31,
     "unsub": 0,
     "bounced": 0,
-    "ghl_sent": 747
+    "ghl_sent": 748
    },
    "sms": {
-    "sent": 424,
-    "delivered": 370,
-    "failed": 52,
+    "sent": 530,
+    "delivered": 463,
+    "failed": 65,
     "optouts": 0,
-    "blocked_tx": 36
+    "blocked_tx": 45
    }
   }
  },
  "upsells": {
   "power_plan": {
-   "count": 85,
-   "base": 169,
+   "count": 87,
+   "base": 170,
    "price_per_month": 95,
    "billing_start": "2026-12-04"
   },
