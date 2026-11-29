@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "as_of": "Nov 28, 6:57pm ET",
+ "as_of": "Nov 29, 1:10am ET",
  "yesterday": "2026-11-27",
  "ticket_holders": {
   "total": 186,
@@ -13,8 +13,8 @@
  },
  "summary": {
   "headline": "8 new tickets yesterday (6 paid + 2 brothers; 186 total, 4 days to go)",
-  "win": "“(WC6) - The Best Black Friday Gift Is FREE.” clicked at 6.1%, 1.5x the campaign average",
-  "watch": "promote texts not delivered 23.5% to date (33,848 of 144,312 texts not delivered), above 5%. Main cause: 21,224 of 33,848 (63%) blocked by GHL's Texas SMS safeguard."
+  "win": "“(WC6) - The Best Black Friday Gift Is FREE.” clicked at 6.1%, 1.4x the campaign average",
+  "watch": "promote texts not delivered 23.5% to date (33,849 of 144,315 texts not delivered), above 5%. Main cause: 21,225 of 33,849 (63%) blocked by GHL's Texas SMS safeguard."
  },
  "promote": {
   "yesterday": {
@@ -40,23 +40,23 @@
   },
   "to_date": {
    "email": {
-    "sent": 802881,
+    "sent": 802963,
     "emails": 39,
     "whole": 39,
-    "rated": 802881,
-    "delivered": 793059,
-    "opened": 245102,
-    "clicked": 2186,
-    "unsub": 986,
+    "rated": 802963,
+    "delivered": 793143,
+    "opened": 245622,
+    "clicked": 2187,
+    "unsub": 997,
     "bounced": 4282,
-    "ghl_sent": 803678
+    "ghl_sent": 803762
    },
    "sms": {
-    "sent": 144312,
-    "delivered": 109975,
-    "failed": 33848,
-    "optouts": 212,
-    "blocked_tx": 21224
+    "sent": 144315,
+    "delivered": 109980,
+    "failed": 33849,
+    "optouts": 213,
+    "blocked_tx": 21225
    }
   }
  },
@@ -89,7 +89,7 @@
     "whole": 21,
     "rated": 2804,
     "delivered": 2809,
-    "opened": 1245,
+    "opened": 1254,
     "clicked": 0,
     "unsub": 0,
     "bounced": 0,
@@ -133,8 +133,8 @@
     "whole": 5,
     "rated": 743,
     "delivered": 748,
-    "opened": 315,
-    "clicked": 31,
+    "opened": 322,
+    "clicked": 32,
     "unsub": 0,
     "bounced": 0,
     "ghl_sent": 748

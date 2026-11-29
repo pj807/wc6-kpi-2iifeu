@@ -2,8 +2,8 @@ WarriorCon 6 — report for Nov 27 (updated Nov 28, 7:00am ET)
 
 SUMMARY
 • 8 new tickets yesterday (6 paid + 2 brothers; 186 total, 4 days to go)
-• Win: “(WC6) - The Best Black Friday Gift Is FREE.” clicked at 6.1%, 1.5x the campaign average
-• Watch: promote texts not delivered 23.5% to date (33,848 of 144,312 texts not delivered), above 5%. Main cause: 21,224 of 33,848 (63%) blocked by GHL's Texas SMS safeguard.
+• Win: “(WC6) - The Best Black Friday Gift Is FREE.” clicked at 6.1%, 1.4x the campaign average
+• Watch: promote texts not delivered 23.5% to date (33,849 of 144,315 texts not delivered), above 5%. Main cause: 21,225 of 33,849 (63%) blocked by GHL's Texas SMS safeguard.
 
 LEFT TO SEND (until Dec 2)
 Promote: 3 emails · 3 texts — next: Sun Nov 29, 6:00am ET
@@ -22,19 +22,19 @@ To date: 16 claimed · 1 added the Warrior App (6%)
 PROMOTE (non-ticket holders)
 Yesterday — Email: 22,360 sent · 24.5% open · 0.2% click
 Yesterday — SMS: 3,484 sent · 82.1% delivered
-To date — Email: 802,881 sent · 30.9% open · 0.3% click
-To date — SMS: 144,312 sent · 76.2% delivered
+To date — Email: 802,963 sent · 31.0% open · 0.3% click
+To date — SMS: 144,315 sent · 76.2% delivered
 
 POST-TICKET SEDUCTION (ticket holders)
 Yesterday — Email: 158 sent · 40.5% open
 Yesterday — SMS: 123 sent · 87.0% delivered
-To date — Email: 2,804 sent · 44.3% open
+To date — Email: 2,804 sent · 44.6% open
 To date — SMS: 1,997 sent · 87.1% delivered
 
 BRING YOUR BROTHER INVITES (ticket holders)
 Yesterday — Email: 154 sent · 39.2% open
 Yesterday — SMS: 106 sent · 86.8% delivered
-To date — Email: 743 sent · 42.1% open
+To date — Email: 743 sent · 43.0% open
 To date — SMS: 530 sent · 87.4% delivered
 
 UPSELLS
