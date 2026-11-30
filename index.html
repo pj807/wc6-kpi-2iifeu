@@ -90,6 +90,11 @@
   .up1 .un{font:700 38px/1 var(--head);min-width:52px}
   .up1 .ut{font-size:12px;color:var(--muted);line-height:1.4}
   .up1 .ut b{display:block;color:var(--fg);font-size:13px;font-weight:600;letter-spacing:.02em}
+  .upcp{font-size:12px;color:var(--muted);line-height:1.4;margin:-4px 0 2px 66px}   /* v1.8 checkout page line under Warrior App */
+  .upcp b{color:var(--fg);font-weight:600}
+  table.k tr.sub td:first-child{padding-left:38px}
+  table.k tr.sub td.none{color:var(--muted)}
+  table.k tr.sub td:first-child .sn{display:block;font-size:11.5px;color:var(--muted);margin-top:3px;overflow-wrap:anywhere}
   .tile .v{font:700 44px/1.05 var(--head);margin-top:10px}
   .tile .n{font-size:12px;color:var(--muted);margin-top:6px}
   .tile .n.warn{color:var(--red)}
@@ -467,6 +472,7 @@
         <tbody id="upBody"></tbody>
       </table>
     </div>
+    <p class="note" id="upNote"></p>
   </section>
 
   <!-- DAILY CHART -->
@@ -540,7 +546,7 @@
 
 <script>
 // The version of THIS page. Bump it (and changelog.json) whenever the page changes; daily data refreshes never change it.
-const PAGE_VERSION = '1.7';
+const PAGE_VERSION = '1.8';
 
 const $ = id => document.getElementById(id);
 const N = n => n == null ? '—' : Math.round(n).toLocaleString('en-US');
@@ -853,8 +859,10 @@ function renderStatic() {
   const pcBase = pp.base != null ? pp.base : h.paid + h.comps;   // Warrior App % = of paid + comp ticket holders (v1.6)
   const B = D.byb || {to_date: 0, app: 0, yesterday: 0, app_yesterday: 0};
   const brN = h.brothers || 0, brY = h.new_brothers_yesterday || 0, paidY = h.new_paid_yesterday != null ? h.new_paid_yesterday : h.new_yesterday;
+  const CP = pp.checkout_page || {}, cpT = (CP.holders || 0) + (CP.no_ticket || 0);   // v1.8 checkout page
   const ups = `<div class="ups">`
     + `<div class="up1"><span class="un">${N(pp.count)}</span><span class="ut"><b>Warrior App</b>${PF(P(pp.count, pcBase))} of paid + comp ticket holders · free until ${fmtD(pp.billing_start)}</span></div>`
+    + (cpT ? `<div class="upcp">↳ <b>${N(cpT)}</b> from the Warrior App checkout page${CP.live_since ? ` · live since ${fmtD(CP.live_since)}` : ''}</div>` : '')
     + `<div class="up1"><span class="un">${N(bb.people)}</span><span class="ut"><b>Business Bible</b>${PF(bbRate)} of paid buyers · ${bb.count} sales · ${$$(bb.revenue)}</span></div></div>`;
   const tiles = [
     ['all th', '', 'Ticket holders', 'Everyone with a WC6 ticket, including comps and free brother tickets.', N(h.total),
@@ -944,9 +952,27 @@ function upsellRows(short) {
     `<tr><td><span class="ch">APP</span>Power Plan sign-ups</td><td data-l="${esc(rl)}"${ppR ? '' : ' class="dim"'}>${ppR ? `<b>${N(ppR)}</b>` : '0'}</td><td data-l="To date"><b>${N(pp.count)}</b></td>`
   + `<td data-l="Take rate">${tip(PF(P(pp.count, pcB)), `${pp.count} of ${pcB}`, `${pp.count} of ${pcB} paid + comp ticket holders took the Power Plan (brothers' sign-ups are counted under Bring your brother)`)}</td>`
   + `<td data-l="Revenue">$0 now<span class="per">$${pp.price_per_month}/mo from ${fmtD(pp.billing_start)}</span></td></tr>`
+  + cpRow(rl)
   + `<tr><td><span class="ch">BUMP</span>Business Bible</td><td data-l="${esc(rl)}"${bbR ? '' : ' class="dim"'}>${bbR ? `<b>${N(bbR)}</b>` : '0'}</td><td data-l="To date"><b>${N(bb.count)}</b></td>`
   + `<td data-l="Take rate">${tip(PF(P(bb.people, h.paid)), `${bb.people} of ${h.paid}`, `${bb.people} of ${h.paid} paid ticket buyers bought the Business Bible (${bb.count} sales: ${bb.bump} added at ticket checkout, ${bb.standalone} bought on its own)`)}</td>`
   + `<td data-l="Revenue"><b>${$$(bb.revenue)}</b><span class="per">${bb.bump} at checkout + ${bb.standalone} on its own</span></td></tr>`;
+}
+
+// v1.8: the standalone Warrior App checkout page, a breakdown of the Power Plan row. Ticket holders are inside the
+// Power Plan total; buyers without a ticket are shown here only. Yesterday = the 7am snapshot, like the report.
+function cpRow(rl) {
+  const CP = D.upsells.power_plan.checkout_page;
+  if (!CP || !CP.live_since) { $('upNote').textContent = ''; return ''; }
+  const sum = k => D.days.filter(d => d.d >= range.from && d.d <= range.to).reduce((a, d) => a + (d[k] || 0), 0);
+  const hR = range.preset === 'all' ? CP.holders : range.preset === 'yday' ? CP.yesterday_holders : sum('cp');
+  const nR = range.preset === 'all' ? CP.no_ticket : range.preset === 'yday' ? CP.yesterday_no_ticket : sum('cpn');
+  const split = (h, n) => [h ? `${N(h)} ticket holder${h === 1 ? '' : 's'}` : '', n ? `${N(n)} without a ticket` : ''].filter(Boolean).join(' + ');
+  const none = CP.holders + CP.no_ticket ? 'none' : 'none yet';
+  const cell = (l, h, n) => h + n ? `<td data-l="${esc(l)}"><b>${N(h + n)}</b><span class="per">${split(h, n)}</span></td>` : `<td data-l="${esc(l)}" class="none">${none}</td>`;
+  $('upNote').textContent = 'Ticket holders who buy on the page are already inside the Warrior App total. Buyers without a ticket are shown here but kept out of the total and its %.';
+  return `<tr class="sub"><td>↳ from the Warrior App checkout page<span class="sn">${esc(CP.url || 'warriorcon6.com/warrior-ai-checkout')} · live since ${fmtD(CP.live_since)}</span></td>`
+    + cell(rl, hR, nR) + cell('To date', CP.holders, CP.no_ticket)
+    + `<td data-l="Take rate" class="dim">—</td><td data-l="Revenue" class="dim">$0 now</td></tr>`;
 }
 
 // ---------- bring your brother (follows the date filter; yesterday = the 7am snapshot) ----------

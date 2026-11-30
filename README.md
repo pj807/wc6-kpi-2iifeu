@@ -74,6 +74,13 @@ If the page is open when new numbers arrive, a bar says "New data in" with a Sho
 - **Text clicks:** GHL doesn't provide click counts for text links through the API, so they show as "pending".
 - **Not delivered (v1.5.4):** a text counts as "Not delivered" when GHL marks it **failed** or **undelivered** in the conversation history (the message export). Each one is split by GHL's error text into **blocked · Texas SMS safeguard** (GHL's own block on texts to or from Texas numbers) and **carrier / other** (for example unreachable numbers, UK numbers, carrier errors). The Watch card names the main cause when one reason is half or more of them.
   - **Why GHL's workflow panel shows fewer:** the Failed tile in a workflow's Stats view counts only some of these. On Nov 15, Promote SMS 12 showed 430 failed in the panel, while the message history had 580 failed + 23 undelivered (603). GHL doesn't say which ones the panel leaves out. Sent and delivered match the panel exactly. The page uses the message history because it covers every text and gives the reason.
+- **Warrior App checkout page (v1.8):** warriorcon6.com/warrior-ai-checkout is the step "Warrior AI Upsell Only" in the WarriorCon6 funnel. It sells the Power Plan (product "Power Plan $95/m", price "Warrior App @ $95/m (WarriorCon6)"): $0 today, free until Dec 4, then $95/mo. It went live Nov 29. Settings are in `config.json` → `upsells.power_plan` (`checkout_page_step_id`, `checkout_page_live_since`, `checkout_page_url`).
+  - **How an order is found:** a paid Power Plan order whose `sourceMeta.stepId` (from the orders list) is `checkout_page_step_id`, made on or after `checkout_page_live_since` (Pacific day).
+  - **Counted once, by person:** the person's first Power Plan sign-up decides where they signed up. Refunds and team test orders (`ticket_holder_rule.team_test_orders`, 2 from the page on Nov 29, $0) are left out.
+  - **Ticket holders** (paid + comp) who sign up on the page are already inside the Warrior App total. The page row is a breakdown of it.
+  - **Buyers without a ticket** show only in the page row ("N without a ticket"). They're kept out of the Warrior App total and its %, which stays "of paid + comp ticket holders".
+  - **Brothers** who sign up on the page stay under Bring Your Brother.
+  - **Yesterday** uses the 7am snapshot (`data.json` → `frozen.checkout_page`), like the rest of the report.
 - **Power Plan:** paid sign-ups by ticket holders. **Business Bible:** every paid sale, whether added at ticket checkout or bought on its own.
 
 ## Executive summary rules (set in `config.json` → `summary_rules`)

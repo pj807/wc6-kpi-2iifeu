@@ -32,6 +32,16 @@
     "order_id": "6b003aac17120007ab38e872",
     "date": "2026-11-20",
     "amount": 0
+   },
+   {
+    "order_id": "6b0c4077635523fd05509dc7",
+    "date": "2026-11-29",
+    "amount": 0
+   },
+   {
+    "order_id": "6b0c5374c9de2f72aae015f7",
+    "date": "2026-11-29",
+    "amount": 0
    }
   ]
  },
@@ -51,7 +61,11 @@
    "product_id": "69111e01c5429ee337c0de0e",
    "name_prefix": "Power Plan $95/m",
    "price_per_month": 95,
-   "billing_start": "2026-12-04"
+   "billing_start": "2026-12-04",
+   "checkout_page_step_id": "4d8a75c8-bff6-432b-bac4-4fafd3f644be",
+   "checkout_page_live_since": "2026-11-29",
+   "checkout_page_url": "warriorcon6.com/warrior-ai-checkout",
+   "_checkout_page_how": "v1.8: the standalone Warrior App checkout page = step 'Warrior AI Upsell Only' in the WarriorCon6 funnel (product 'Power Plan $95/m', price 'Warrior App @ $95/m (WarriorCon6)'). A Power Plan order counts as 'from the checkout page' when its sourceMeta stepId is checkout_page_step_id and it was made on/after checkout_page_live_since (Pacific day). First sign-up per person. Paid + comp ticket holders whose first sign-up came from the page are a breakdown of the Warrior App total. Buyers without a ticket are shown in the checkout-page row only, never in the Warrior App total or its %. Brothers stay in Bring Your Brother."
   },
   "business_bible": {
    "name_prefix": "Warrior Business Bible"
@@ -74,7 +88,8 @@
    "7331b3d4-d55f-4414-b466-8d2d9cb98153",
    "e59c7206-0d1b-46f5-89c5-259dae579d5a",
    "d07f0396-4e04-49e2-aff9-b0185944fe43",
-   "900a7934-907f-405e-81be-5b5c3442d5dd"
+   "900a7934-907f-405e-81be-5b5c3442d5dd",
+   "ffc64c86-3b5f-4492-8377-7193a5670fb7"
   ]
  },
  "display_timezone": "America/New_York",
@@ -129,10 +144,12 @@
   },
   "post_ticket": {
    "email_workflows": [
-    "87a56fa4-9b20-4e25-82cb-24d353027e89"
+    "87a56fa4-9b20-4e25-82cb-24d353027e89",
+    "dafb3af9-0358-40e5-83b1-b69b90ff3062"
    ],
    "sms_workflows": [
-    "ab0e73fd-f630-4da6-8678-1c00faa50e54"
+    "ab0e73fd-f630-4da6-8678-1c00faa50e54",
+    "979fcdb4-3f4a-47e6-b718-d13e1605d867"
    ],
    "sms_optout_smart_list": null
   },
@@ -298,7 +315,7 @@
   },
   {
    "id": "87a56fa4-9b20-4e25-82cb-24d353027e89",
-   "name": "1.03 - WC6 Ticket Holder Emails (Nov 7-30)",
+   "name": "1.03 - WC6 Ticket Holder Emails (Nov 7-Dec 1)",
    "label": "post_ticket",
    "channel": "email",
    "steps": [
@@ -524,7 +541,7 @@
   },
   {
    "id": "ab0e73fd-f630-4da6-8678-1c00faa50e54",
-   "name": "1.04 - WC6 Ticket Holder Text (Nov 10-30)",
+   "name": "1.04 - WC6 Ticket Holder Text (Nov 10-Dec 1)",
    "label": "post_ticket",
    "channel": "sms",
    "steps": [
@@ -550,16 +567,30 @@
   },
   {
    "id": "87643c5a-b479-4942-a8e0-70a1aff8634d",
-   "name": "1.05 - WC6 Bring a Brother Emails (Nov 24-29)",
+   "name": "1.05 - WC6 Bring a Brother Emails (Nov 24-Dec 1)",
    "label": "byb",
    "channel": "email",
    "steps": []
   },
   {
    "id": "39f1b835-f86e-448e-85d8-0ea35c17daa8",
-   "name": "1.06 - WC6 Bring a Brother Text (Nov 24-29)",
+   "name": "1.06 - WC6 Bring a Brother Text (Nov 24-Dec 1)",
    "label": "byb",
    "channel": "sms",
+   "steps": []
+  },
+  {
+   "id": "979fcdb4-3f4a-47e6-b718-d13e1605d867",
+   "name": "1.07 - WC6 Ticket Holder Zoom Text (Dec 1-2)",
+   "label": "post_ticket",
+   "channel": "sms",
+   "steps": []
+  },
+  {
+   "id": "dafb3af9-0358-40e5-83b1-b69b90ff3062",
+   "name": "1.08 - WC6 Ticket Holder Zoom Email (Dec 2)",
+   "label": "post_ticket",
+   "channel": "email",
    "steps": []
   }
  ],

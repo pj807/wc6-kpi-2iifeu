@@ -4,6 +4,16 @@ The version only changes when the page itself changes. Daily data refreshes keep
 New features go up a minor number (1.1, 1.2). Fixes go up a patch number (1.0.1).
 The "What's new" panel on the page reads `changelog.json`, so update both files together.
 
+## v1.8 · Warrior App checkout page · Nov 30, 2026
+
+- **New: Warrior App checkout page.** Sign-ups from the standalone page warriorcon6.com/warrior-ai-checkout (live since Nov 29) now have their own line. It sells the Warrior Power Plan: $0 today, free until Dec 4, then $95/mo.
+- **Upsells tile:** a small line under Warrior App says "↳ N from the Warrior App checkout page · live since Nov 29". It's hidden while there are none.
+- **App & add-ons:** a new row under Power Plan, "↳ from the Warrior App checkout page", follows the date filter. It shows the selected dates and to date, split into ticket holders and people without a ticket.
+- **Counted once, kept apart.** Ticket holders who sign up on the page were already in the Warrior App total, and they still are. People without a ticket are shown in the new row only, so the Warrior App total and its % (of paid + comp ticket holders) don't change. Brothers who sign up there stay under Bring Your Brother.
+- **Garrett's report** has a new line under Warrior App: "Warrior App checkout page (live since Nov 29): N sign-ups (M yesterday) · K without a ticket".
+- **Team tests:** 2 test sign-ups on the page (Nov 29, $0) are left out.
+- **Plan re-read Nov 30:** 1.03, 1.04, 1.05 and 1.06 now run to Dec 1 (Nov 30 + Dec 1 emails and texts added, send times updated). New Post-ticket workflows 1.07 (4 Zoom texts, Dec 1-2) and 1.08 (Zoom email, Dec 2) were added. The Zoom Join Click > Google Sheet workflow sends nothing and is excluded.
+
 ## v1.7 · Bring a Brother invites · Nov 25, 2026
 
 - **New audience: Bring a brother invites.** The invite emails (1.05, Nov 24-29) and texts (1.06, Nov 24-29) that go to ticket holders now have their own table under By campaign, with the same columns as Promote and Post-ticket. It follows the date filter and shows under All and Ticket holders.

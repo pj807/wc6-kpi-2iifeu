@@ -1,6 +1,6 @@
 {
  "_how": "WC6 send plan, read once from GoHighLevel (read-only GET of each workflow in Chrome). Each run marks a step sent when its sends show up; it never changes this file. Re-read only when PJ asks. when.type: date = GHL 'wait until' date/time (ET) plus plus_hours; after_previous = N hours after the previous step; with_previous = right after it; on_enrollment = when the contact enters the workflow; relative_to_purchase = shown as 'rolling'.",
- "read_at": "2026-11-25",
+ "read_at": "2026-11-30",
  "timezone": "America/New_York",
  "until": "2026-12-02",
  "workflows": [
@@ -42,12 +42,12 @@
   },
   {
    "id": "87a56fa4-9b20-4e25-82cb-24d353027e89",
-   "name": "1.03 - WC6 Ticket Holder Emails (Nov 7-30)",
+   "name": "1.03 - WC6 Ticket Holder Emails (Nov 7-Dec 1)",
    "wf": "1.03 Emails",
    "audience": "post_ticket",
    "channel": "email",
-   "version": 9,
-   "updated_at": "2026-11-20T18:30:07.085Z"
+   "version": 14,
+   "updated_at": "2026-11-30T14:44:50.555Z"
   },
   {
    "id": "9113e15e-11ed-4cc4-913d-641d92cd8d30",
@@ -60,12 +60,12 @@
   },
   {
    "id": "ab0e73fd-f630-4da6-8678-1c00faa50e54",
-   "name": "1.04 - WC6 Ticket Holder Text (Nov 10-30)",
+   "name": "1.04 - WC6 Ticket Holder Text (Nov 10-Dec 1)",
    "wf": "1.04 Texts",
    "audience": "post_ticket",
    "channel": "sms",
-   "version": 7,
-   "updated_at": "2026-11-20T18:43:28.133Z"
+   "version": 9,
+   "updated_at": "2026-11-30T14:41:04.980Z"
   },
   {
    "id": "50e67534-dbf1-4628-aff4-1cae09823865",
@@ -78,21 +78,39 @@
   },
   {
    "id": "87643c5a-b479-4942-a8e0-70a1aff8634d",
-   "name": "1.05 - WC6 Bring a Brother Emails (Nov 24-29)",
+   "name": "1.05 - WC6 Bring a Brother Emails (Nov 24-Dec 1)",
    "wf": "1.05 Emails",
    "audience": "byb",
    "channel": "email",
-   "version": 6,
-   "updated_at": "2026-11-25T05:28:40.620Z"
+   "version": 8,
+   "updated_at": "2026-11-29T16:33:52.324Z"
   },
   {
    "id": "39f1b835-f86e-448e-85d8-0ea35c17daa8",
-   "name": "1.06 - WC6 Bring a Brother Text (Nov 24-29)",
+   "name": "1.06 - WC6 Bring a Brother Text (Nov 24-Dec 1)",
    "wf": "1.06 Texts",
    "audience": "byb",
    "channel": "sms",
-   "version": 3,
-   "updated_at": "2026-11-25T05:10:26.303Z"
+   "version": 5,
+   "updated_at": "2026-11-29T16:34:02.645Z"
+  },
+  {
+   "id": "979fcdb4-3f4a-47e6-b718-d13e1605d867",
+   "name": "1.07 - WC6 Ticket Holder Zoom Text (Dec 1-2)",
+   "wf": "1.07 Texts",
+   "audience": "post_ticket",
+   "channel": "sms",
+   "version": 5,
+   "updated_at": "2026-11-30T19:39:27.404Z"
+  },
+  {
+   "id": "dafb3af9-0358-40e5-83b1-b69b90ff3062",
+   "name": "1.08 - WC6 Ticket Holder Zoom Email (Dec 2)",
+   "wf": "1.08 Emails",
+   "audience": "post_ticket",
+   "channel": "email",
+   "version": 4,
+   "updated_at": "2026-11-30T19:49:01.991Z"
   }
  ],
  "steps": [
@@ -1399,10 +1417,27 @@
    "when": {
     "type": "date",
     "date": "2026-11-30",
+    "time_et": "06:00",
+    "plus_hours": 0
+   },
+   "text": "(WC6) - 48 HOURS. I NEED YOU TO DO THIS."
+  },
+  {
+   "workflow": "87a56fa4-9b20-4e25-82cb-24d353027e89",
+   "wf": "1.03 Emails",
+   "audience": "post_ticket",
+   "channel": "email",
+   "num": 24,
+   "step_id": "ee99eb8b-e1ab-487e-9f5c-1fcd1628514d",
+   "name": "Email - Dec 1 Ticket Holder",
+   "branch": "main",
+   "when": {
+    "type": "date",
+    "date": "2026-12-01",
     "time_et": "11:30",
     "plus_hours": 0
    },
-   "text": "(WC6) - 48 HOURS. FOURTEEN YEARS. ONE MOMENT."
+   "text": "(WC6) - TOMORROW MORNING. WE GO TO WORK."
   },
   {
    "workflow": "9113e15e-11ed-4cc4-913d-641d92cd8d30",
@@ -1881,7 +1916,7 @@
    "channel": "sms",
    "num": 21,
    "step_id": "81605f56-f604-4fec-92c3-0393f987dbad",
-   "name": "SMS 21 - Nov 30 (wc-day49)",
+   "name": "SMS 21 - Nov 30 (wc-day50)",
    "branch": "main",
    "when": {
     "type": "date",
@@ -1889,8 +1924,26 @@
     "time_et": "12:30",
     "plus_hours": 0
    },
-   "text": "48 hours. Fourteen years. One moment. Read it:",
+   "text": "48 hours. Clear your calendar, secure your space and activate Warrior AI today. Read it:",
    "link": "wc-day49"
+  },
+  {
+   "workflow": "ab0e73fd-f630-4da6-8678-1c00faa50e54",
+   "wf": "1.04 Texts",
+   "audience": "post_ticket",
+   "channel": "sms",
+   "num": 22,
+   "step_id": "21d8a48b-d51e-4f8c-ac06-50a552c428ca",
+   "name": "SMS 22 - Dec 1 (wc-day51)",
+   "branch": "main",
+   "when": {
+    "type": "date",
+    "date": "2026-12-01",
+    "time_et": "12:30",
+    "plus_hours": 0
+   },
+   "text": "Tomorrow morning we go to work. Run your final checklist tonight. Read it:",
+   "link": "wc-day51"
   },
   {
    "workflow": "50e67534-dbf1-4628-aff4-1cae09823865",
@@ -2312,6 +2365,40 @@
    "text": "(WC6) - Make the Call, Brother."
   },
   {
+   "workflow": "87643c5a-b479-4942-a8e0-70a1aff8634d",
+   "wf": "1.05 Emails",
+   "audience": "byb",
+   "channel": "email",
+   "num": 7,
+   "step_id": "6317d204-fbe5-4df7-923b-57b1489b232b",
+   "name": "Email - Nov 30 Bring a Brother",
+   "branch": "main",
+   "when": {
+    "type": "date",
+    "date": "2026-11-30",
+    "time_et": "12:00",
+    "plus_hours": 0
+   },
+   "text": "(WC6) - There's Still Room for Him…"
+  },
+  {
+   "workflow": "87643c5a-b479-4942-a8e0-70a1aff8634d",
+   "wf": "1.05 Emails",
+   "audience": "byb",
+   "channel": "email",
+   "num": 8,
+   "step_id": "34d0c986-89e4-4156-9c8c-99efbcb98005",
+   "name": "Email - Dec 1 Bring a Brother",
+   "branch": "main",
+   "when": {
+    "type": "date",
+    "date": "2026-12-01",
+    "time_et": "12:00",
+    "plus_hours": 0
+   },
+   "text": "(WC6) - Tomorrow. One Last Opportunity."
+  },
+  {
    "workflow": "39f1b835-f86e-448e-85d8-0ea35c17daa8",
    "wf": "1.06 Texts",
    "audience": "byb",
@@ -2408,10 +2495,129 @@
    "when": {
     "type": "date",
     "date": "2026-11-29",
-    "time_et": "14:00",
+    "time_et": "16:00",
     "plus_hours": 0
    },
    "text": "Brother, 3 days until WARRIORCon 6. My final invitation to BRING A BROTHER. Whose face kee"
+  },
+  {
+   "workflow": "39f1b835-f86e-448e-85d8-0ea35c17daa8",
+   "wf": "1.06 Texts",
+   "audience": "byb",
+   "channel": "sms",
+   "num": 7,
+   "step_id": "3dbd4683-50dd-4a14-9ed0-d7b3c3d14107",
+   "name": "SMS - Nov 30 Bring a Brother",
+   "branch": "main",
+   "when": {
+    "type": "date",
+    "date": "2026-11-30",
+    "time_et": "16:00",
+    "plus_hours": 0
+   },
+   "text": "Brother, 48 hours until WARRIORCon 6. There's still time to bring a brother. If you've inv"
+  },
+  {
+   "workflow": "39f1b835-f86e-448e-85d8-0ea35c17daa8",
+   "wf": "1.06 Texts",
+   "audience": "byb",
+   "channel": "sms",
+   "num": 8,
+   "step_id": "e0c0578d-f1eb-44d4-8b2d-1a5123982059",
+   "name": "SMS - Dec 1 Bring a Brother",
+   "branch": "main",
+   "when": {
+    "type": "date",
+    "date": "2026-12-01",
+    "time_et": "16:00",
+    "plus_hours": 0
+   },
+   "text": "Brother, TOMORROW WE BEGIN. One final opportunity to BRING A BROTHER to WARRIORCon 6. His "
+  },
+  {
+   "workflow": "979fcdb4-3f4a-47e6-b718-d13e1605d867",
+   "wf": "1.07 Texts",
+   "audience": "post_ticket",
+   "channel": "sms",
+   "num": 1,
+   "step_id": "4371f464-6475-42e9-b8f8-80e41b5b82c9",
+   "name": "SMS 1 - Dec 1 8:00 PM ET (wc6-zoom)",
+   "branch": "main",
+   "when": {
+    "type": "date",
+    "date": "2026-12-01",
+    "time_et": "20:00",
+    "plus_hours": 0
+   },
+   "text": "WarriorCon 6 starts 9am-6pm ET! Set yourself up for three powerful days. Be on a computer "
+  },
+  {
+   "workflow": "979fcdb4-3f4a-47e6-b718-d13e1605d867",
+   "wf": "1.07 Texts",
+   "audience": "post_ticket",
+   "channel": "sms",
+   "num": 2,
+   "step_id": "de6c0adb-85a5-410a-bb21-2a5245e28f84",
+   "name": "SMS 2 - Dec 2 8:00 AM ET (wc6-zoom)",
+   "branch": "main",
+   "when": {
+    "type": "date",
+    "date": "2026-12-02",
+    "time_et": "08:00",
+    "plus_hours": 0
+   },
+   "text": "WarriorCon 6 begins at 9am! Be in a private space, on your computer ready to go! Zoom:"
+  },
+  {
+   "workflow": "979fcdb4-3f4a-47e6-b718-d13e1605d867",
+   "wf": "1.07 Texts",
+   "audience": "post_ticket",
+   "channel": "sms",
+   "num": 3,
+   "step_id": "bb3e5cb7-d2a2-45ed-9255-e39a83cfce3a",
+   "name": "SMS 3 - Dec 2 8:55 AM ET (wc6-zoom)",
+   "branch": "main",
+   "when": {
+    "type": "date",
+    "date": "2026-12-02",
+    "time_et": "08:55",
+    "plus_hours": 0
+   },
+   "text": "Time to get on Zoom for WarriorCon 6 beginning in 5 minutes! Zoom:"
+  },
+  {
+   "workflow": "979fcdb4-3f4a-47e6-b718-d13e1605d867",
+   "wf": "1.07 Texts",
+   "audience": "post_ticket",
+   "channel": "sms",
+   "num": 4,
+   "step_id": "243b340f-8cde-4bf6-8937-eb5bdbe4c237",
+   "name": "SMS 4 - Dec 2 12:55 PM ET lunch return (wc6-zoom)",
+   "branch": "main",
+   "when": {
+    "type": "date",
+    "date": "2026-12-02",
+    "time_et": "12:55",
+    "plus_hours": 0
+   },
+   "text": "Time to join us back on Zoom for WarriorCon 6 beginning in 5 minutes! Zoom:"
+  },
+  {
+   "workflow": "dafb3af9-0358-40e5-83b1-b69b90ff3062",
+   "wf": "1.08 Emails",
+   "audience": "post_ticket",
+   "channel": "email",
+   "num": 1,
+   "step_id": "9e71064a-1381-48e7-ab8a-f673e896f2e7",
+   "name": "Email - Dec 2 WarriorCon 6 is HERE (Zoom)",
+   "branch": "main",
+   "when": {
+    "type": "date",
+    "date": "2026-12-02",
+    "time_et": "00:00",
+    "plus_hours": 0
+   },
+   "text": "(WC6) - WARRIORCON 6 IS HERE!"
   }
  ],
  "_read_log": [
@@ -2422,7 +2628,9 @@
   "2026-11-16 2:16pm ET re-read 0.0 Emails, 0.1 Emails, 0.0 Texts, 0.2 Emails, 1.03 Emails, 0.1 Texts, 1.04 Texts, 0.3 Texts: 1.03 Emails + Email - Nov 18 Ticket Holder · (WC6) - Stop Trying to Fix Everything… · {'type': 'date', 'date': '2026-11-18', 'time_et': '11:30', 'plus_hours': 0}; 1.03 Emails + Email - Nov 19 Ticket Holder · (WC6) - What Becomes Possible When a Man Decides?... · {'type': 'date', 'date': '2026-11-19', 'time_et': '11:30', 'plus_hours': 0}; 1.03 Emails + Email - Nov 20 Ticket Holder · (WC6) - Your Next 12 Weeks… · {'type': 'date', 'date': '2026-11-20', 'time_et': '11:30', 'plus_hours': 0}; 1.03 Emails + Email - Nov 21 Ticket Holder · (WC6) - The Future Is Built Before It Arrives… · {'type': 'date",
   "2026-11-16 10:58pm ET re-read 0.2 Emails, 0.3 Texts: 0.2 Emails + Email 29 · Your calendar is exposing you. · {'type': 'date', 'date': '2026-11-18', 'time_et': '06:00', 'plus_hours': 0}; 0.2 Emails + Email 30 · Your goals are not your game. · {'type': 'date', 'date': '2026-11-19', 'time_et': '06:00', 'plus_hours': 0}; 0.2 Emails + Email 31 · You're already playing a game. · {'type': 'date', 'date': '2026-11-20', 'time_et': '06:00', 'plus_hours': 0}; 0.2 Emails + Email 32 · You can't take your old life into your new one. · {'type': 'date', 'date': '2026-11-21', 'time_et': '06:00', 'plus_hours': 0}; 0.2 Emails + Email 33 · The man who got you here",
   "2026-11-20 1:56pm ET re-read 0.2 Emails, 1.03 Emails, 1.04 Texts, 0.3 Texts: 0.2 Emails + Email 34 · Your next breakthrough won't save you. · {'type': 'date', 'date': '2026-11-23', 'time_et': '06:00', 'plus_hours': 0}; 0.2 Emails + Email 35 · The day after is where most men lose. · {'type': 'date', 'date': '2026-11-24', 'time_et': '06:00', 'plus_hours': 0}; 0.2 Emails + Email 36 · 12 weeks from now, where will you be? · {'type': 'date', 'date': '2026-11-25', 'time_et': '06:00', 'plus_hours': 0}; 0.2 Emails + Email 37 · What if you're already holding what you've been praying for? · {'type': 'date', 'date': '2026-11-26', 'time_et': '06:00', 'plus_hours': 0}; 0.2 Emails +",
-  "2026-11-25 9:11am ET re-read 0.3 Texts, 1.05 Emails, 1.06 Texts: NEW workflow 1.05 - WC6 Bring a Brother Emails (Nov 24-29) labelled byb (1.05 Emails); 1.05 Emails + Email - Nov 24 Bring a Brother · (WC6) - I've Got a Gift for You… · {'type': 'date', 'date': '2026-11-24', 'time_et': '12:05', 'plus_hours': 0}; 1.05 Emails + Email - Nov 25 Bring a Brother · (WC6) - Whose Face Comes to Mind? · {'type': 'date', 'date': '2026-11-25', 'time_et': '06:00', 'plus_hours': 0}; 1.05 Emails + Email - Nov 26 Bring a Brother · (WC6) - Freely You Have Received. Freely Give. · {'type': 'date', 'date': '2026-11-26', 'time_et': '06:00', 'plus_hours': 0}; 1.05 Emails + Email -"
+  "2026-11-25 9:11am ET re-read 0.3 Texts, 1.05 Emails, 1.06 Texts: NEW workflow 1.05 - WC6 Bring a Brother Emails (Nov 24-29) labelled byb (1.05 Emails); 1.05 Emails + Email - Nov 24 Bring a Brother · (WC6) - I've Got a Gift for You… · {'type': 'date', 'date': '2026-11-24', 'time_et': '12:05', 'plus_hours': 0}; 1.05 Emails + Email - Nov 25 Bring a Brother · (WC6) - Whose Face Comes to Mind? · {'type': 'date', 'date': '2026-11-25', 'time_et': '06:00', 'plus_hours': 0}; 1.05 Emails + Email - Nov 26 Bring a Brother · (WC6) - Freely You Have Received. Freely Give. · {'type': 'date', 'date': '2026-11-26', 'time_et': '06:00', 'plus_hours': 0}; 1.05 Emails + Email -",
+  "2026-11-30 3:41pm ET re-read 1.03 Emails, 1.04 Texts, 1.05 Emails, 1.06 Texts: 1.03 Emails Email - Nov 30 Ticket Holder: text '(WC6) - 48 HOURS. FOURTEEN YEARS. ONE MOMENT.' -> '(WC6) - 48 HOURS. I NEED YOU TO DO THIS.'; 1.03 Emails Email - Nov 30 Ticket Holder: time {'type': 'date', 'date': '2026-11-30', 'time_et': '11:30', 'plus_hours': 0} -> {'type': 'date', 'date': '2026-11-30', 'time_et': '06:00', 'plus_hours': 0}; 1.03 Emails + Email - Dec 1 Ticket Holder · (WC6) - TOMORROW MORNING. WE GO TO WORK. · {'type': 'date', 'date': '2026-12-01', 'time_et': '11:30', 'plus_hours': 0}; 1.03 Emails: renamed '1.03 - WC6 Ticket Holder Emails (Nov 7-30)' -> '1.03 - WC6 Ticket Hol",
+  "2026-11-30 3:41pm ET re-read 1.07 Texts, 1.08 Emails: NEW workflow 1.07 - WC6 Ticket Holder Zoom Text (Dec 1-2) labelled post_ticket (1.07 Texts); 1.07 Texts + SMS 1 - Dec 1 8:00 PM ET (wc6-zoom) · WarriorCon 6 starts 9am-6pm ET! Set yourself up for three po · {'type': 'date', 'date': '2026-12-01', 'time_et': '20:00', 'plus_hours': 0}; 1.07 Texts + SMS 2 - Dec 2 8:00 AM ET (wc6-zoom) · WarriorCon 6 begins at 9am! Be in a private space, on your c · {'type': 'date', 'date': '2026-12-02', 'time_et': '08:00', 'plus_hours': 0}; 1.07 Texts + SMS 3 - Dec 2 8:55 AM ET (wc6-zoom) · Time to get on Zoom for WarriorCon 6 beginning in 5 minutes! · {'type': 'd"
  ],
- "read_at_utc": "2026-11-25T14:11:33Z"
+ "read_at_utc": "2026-11-30T20:41:05Z"
 }

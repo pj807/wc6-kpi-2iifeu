@@ -689,7 +689,7 @@ def main():
                "yesterday_amount": round(sum(ref_amt[r] for r, d in ref_seen.items() if d == yday), 2),
                "seen": ref_seen}
 
-    days = collections.defaultdict(lambda: {"tk": 0, "tkr": 0.0, "pp": 0, "bb": 0, "bbr": 0.0, "br": 0, "bpp": 0})
+    days = collections.defaultdict(lambda: {"tk": 0, "tkr": 0.0, "pp": 0, "bb": 0, "bbr": 0.0, "br": 0, "bpp": 0, "cp": 0, "cpn": 0})
     for c, o in first_buy.items():
         d = days[pt_day(o["created"])]
         d["tk"] += 1; d["tkr"] += tick_amt(o)
@@ -700,10 +700,18 @@ def main():
 
     # Power Plan: first sign-up per contact. Paid + comp ticket holders -> Upsells. Brothers (or a sign-up from the
     # BYB Warrior AI step) -> Bring Your Brother only (v1.6). Team test brothers are left out.
-    pp_first, pp_non_holders, br_pp = {}, set(), {}
+    # v1.8: the standalone Warrior App checkout page (a funnel step). An order is "from the checkout page" when its
+    # step is checkout_page_step_id, on/after checkout_page_live_since. Ticket holders stay in the Warrior App total
+    # (the page is a breakdown of it); buyers without a ticket are counted for the page row only (pp_none).
+    PPC = UPS["power_plan"]
+    cp_step, cp_since = PPC.get("checkout_page_step_id"), PPC.get("checkout_page_live_since") or "9999"
+    from_cp = lambda o: bool(cp_step) and o.get("step") == cp_step and pt_day(o["created"]) >= cp_since
+    pp_first, pp_non_holders, br_pp, pp_none, pp_orders = {}, set(), {}, {}, {}
     for o in orders:
-        if o["paid"] and not full_refund(o) and has(o, UPS["power_plan"]["name_prefix"]):
+        if o["paid"] and not full_refund(o) and has(o, PPC["name_prefix"]):
             c = o["contact"]
+            if c not in pp_orders or o["created"] < pp_orders[c]["created"]:
+                pp_orders[c] = o            # first Power Plan order per person (where they signed up)
             if c in all_holders:
                 if c not in pp_first or o["created"] < pp_first[c]:
                     pp_first[c] = o["created"]
@@ -712,10 +720,17 @@ def main():
                     br_pp[c] = o["created"]
             else:
                 pp_non_holders.add(c)
+    cp_holders = {c: pp_orders[c]["created"] for c in pp_first if from_cp(pp_orders[c])}
+    pp_none = {c: pp_orders[c]["created"] for c in pp_non_holders if from_cp(pp_orders[c])}
+    cp_brothers = sum(1 for c in br_pp if from_cp(pp_orders[c]))   # stay in Bring Your Brother (logged only)
     for c, when in pp_first.items():
         days[pt_day(when)]["pp"] += 1
     for c, when in br_pp.items():
         days[pt_day(when)]["bpp"] += 1
+    for c, when in cp_holders.items():
+        days[pt_day(when)]["cp"] += 1
+    for c, when in pp_none.items():
+        days[pt_day(when)]["cpn"] += 1
 
     # Business Bible: every paid sale, whether added at ticket checkout (bump) or bought on its own
     bb = {"count": 0, "bump": 0, "standalone": 0, "revenue": 0.0}
@@ -915,11 +930,19 @@ def main():
     byb_y = (frozen.get("byb") if keep else None) or {"claimed": br_y_live, "app": br_app_y_live,
                                                        "to_date": n_br, "to_date_app": len(br_pp)}
     br_y, br_app_y = byb_y["claimed"], byb_y["app"]
+    # Checkout page yesterday (v1.8): same 7am snapshot rule (a snapshot from before v1.8 is filled in once)
+    cp_y = (frozen.get("checkout_page") if keep else None) or {"holders": days[yday]["cp"], "no_ticket": days[yday]["cpn"]}
     new_total = new_y + br_y
     for c in Yd:
         ys = Yd[c].get("sms") or {}
         if ys and "blocked_tx" not in ys:
             ys["blocked_tx"] = min(Y[c]["sms"].get("blocked_tx", 0), ys.get("failed", 0))
+
+    cp_n_h, cp_n_none = len(cp_holders), len(pp_none)
+    cp_label = f"Warrior App checkout page (live since {short_day(cp_since)})" if cp_step else ""
+    cp_y_n = cp_y["holders"] + cp_y["no_ticket"]
+    cp_line = ("  " + cp_label + ": " + (f"{cp_n_h + cp_n_none} sign-up{'s' if cp_n_h + cp_n_none != 1 else ''} ({cp_y_n} yesterday)"
+               + (f" · {cp_n_none} without a ticket" if cp_n_none else "") if cp_n_h + cp_n_none else "none yet"))
 
     wr = SR["win"]
     avg_click = {c: pct(T[c]["email"]["clicked"], T[c]["email"]["delivered"]) for c in T}
@@ -991,6 +1014,7 @@ def main():
         frozen = {"yesterday": yday, "as_of": as_of, "at": now.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                   "Y": Yd, "picks": picks, "rules": rules_used}
     frozen.setdefault("byb", byb_y)
+    frozen.setdefault("checkout_page", cp_y)
 
     hr = SR["headline"]
     prior = [(today - timedelta(days=i)).isoformat() for i in range(2, 2 + hr["compare_days"])]
@@ -1117,6 +1141,7 @@ def main():
            ""] if T["byb"]["email"]["sent"] or T["byb"]["sms"]["sent"] else []),
         "UPSELLS",
         f"Warrior App (Power Plan): {pp_n} · {pp_rate:.1f}% of paid + comp ticket holders",
+        cp_line,
         f"Business Bible: {bb['count']} sales · {money(bb['revenue'])} · bought by {bb['people']} of {n_paid} paid buyers ({bb_rate:.1f}%)",
         "(Texts have no open rate.)",
     ])
@@ -1125,9 +1150,9 @@ def main():
     day_list = []
     d = Date.fromisoformat(CFG["campaign_start"])
     while d <= today:
-        x = days.get(d.isoformat(), {"tk": 0, "tkr": 0, "pp": 0, "bb": 0, "bbr": 0, "br": 0, "bpp": 0})
+        x = days.get(d.isoformat(), {"tk": 0, "tkr": 0, "pp": 0, "bb": 0, "bbr": 0, "br": 0, "bpp": 0, "cp": 0, "cpn": 0})
         day_list.append({"d": d.isoformat(), "tk": x["tk"], "tkr": round(x["tkr"], 2), "pp": x["pp"], "bb": x["bb"], "bbr": round(x["bbr"], 2),
-                         "br": x["br"], "bpp": x["bpp"]})
+                         "br": x["br"], "bpp": x["bpp"], "cp": x["cp"], "cpn": x["cpn"]})
         d += timedelta(days=1)
 
     # Fixed GHL links (from config.json; never created or changed by this script)
@@ -1170,7 +1195,10 @@ def main():
         "refunds": refunds,
         "sales": {"tickets": n_paid, "revenue": round(revenue, 2), "total": round(total_sales, 2),
                   "credited": credited_n, "credited_revenue": round(credited_rev, 2)},
-        "upsells": {"power_plan": {"count": pp_n, "base": n_pc, "price_per_month": pp_cfg["price_per_month"], "billing_start": pp_cfg["billing_start"]},
+        "upsells": {"power_plan": {"count": pp_n, "base": n_pc, "price_per_month": pp_cfg["price_per_month"], "billing_start": pp_cfg["billing_start"],
+                                   "checkout_page": {"live_since": cp_since if cp_step else None, "url": PPC.get("checkout_page_url"),
+                                                     "holders": cp_n_h, "no_ticket": cp_n_none, "total": cp_n_h + cp_n_none,
+                                                     "yesterday_holders": cp_y["holders"], "yesterday_no_ticket": cp_y["no_ticket"]}},
                     "business_bible": {"count": bb["count"], "people": bb["people"], "bump": bb["bump"], "standalone": bb["standalone"],
                                        "revenue": round(bb["revenue"], 2)}},
         "todate": {c: {ch: dict(T[c][ch]) for ch in T[c]} for c in T},
@@ -1214,7 +1242,12 @@ def main():
     for k in ("headline", "win", "watch"):
         log("  " + rules_used[k])
     if pp_non_holders:
-        log(f"Power Plan: {len(pp_non_holders)} sign-up(s) are not ticket holders and were left out.")
+        log(f"Power Plan: {len(pp_non_holders)} sign-up(s) are not ticket holders and were left out of the Warrior App total "
+            f"({len(pp_none)} of them came from the checkout page and show in its row).")
+    if cp_step:   # counts only
+        log(f"Warrior App checkout page (live since {cp_since}): {cp_n_h + cp_n_none} first sign-up(s) = {cp_n_h} ticket holder(s) "
+            f"(inside the Warrior App total) + {cp_n_none} without a ticket (kept out of the total); {cp_brothers} brother(s) counted in "
+            f"Bring Your Brother. Orders on the step: {sum(1 for o in orders if from_cp(o))} (incl. team tests/refunds/repeats).")
     if BYB:   # counts only; names stay in GHL
         tag_br = {c for c in br_tagged if c not in br_test}
         log(f"Bring Your Brother: {len(br_orders)} free ticket order(s) found (funnel {sum(o.get('src') == BYB['funnel_id'] for o in br_orders)}, "
