@@ -1,20 +1,20 @@
 {
  "date": "2026-11-29",
- "as_of": "Nov 29, 12:51pm ET",
+ "as_of": "Nov 29, 6:59pm ET",
  "yesterday": "2026-11-28",
  "ticket_holders": {
-  "total": 190,
-  "paid": 170,
+  "total": 197,
+  "paid": 174,
   "comps": 3,
-  "brothers": 17,
+  "brothers": 20,
   "new_yesterday": 2,
   "new_paid_yesterday": 1,
   "new_brothers_yesterday": 1
  },
  "summary": {
-  "headline": "2 new tickets yesterday (1 paid + 1 brother; 190 total, 3 days to go)",
-  "win": "89 of 173 paid + comp ticket holders (51.4%) signed up for the Warrior App (free until Dec 4)",
-  "watch": "promote texts not delivered 23.3% to date (34,448 of 147,772 texts not delivered), above 5%. Main cause: 21,753 of 34,448 (63%) blocked by GHL's Texas SMS safeguard."
+  "headline": "2 new tickets yesterday (1 paid + 1 brother; 197 total, 3 days to go)",
+  "win": "90 of 177 paid + comp ticket holders (50.8%) signed up for the Warrior App (free until Dec 4)",
+  "watch": "promote texts not delivered 23.3% to date (34,450 of 147,776 texts not delivered), above 5%. Main cause: 21,754 of 34,450 (63%) blocked by GHL's Texas SMS safeguard."
  },
  "promote": {
   "yesterday": {
@@ -40,23 +40,23 @@
   },
   "to_date": {
    "email": {
-    "sent": 825327,
+    "sent": 825437,
     "emails": 40,
     "whole": 40,
-    "rated": 825327,
-    "delivered": 815382,
-    "opened": 250615,
-    "clicked": 2235,
-    "unsub": 1013,
-    "bounced": 4417,
-    "ghl_sent": 826133
+    "rated": 825437,
+    "delivered": 815498,
+    "opened": 251307,
+    "clicked": 2242,
+    "unsub": 1019,
+    "bounced": 4419,
+    "ghl_sent": 826249
    },
    "sms": {
-    "sent": 147772,
-    "delivered": 112792,
-    "failed": 34448,
-    "optouts": 215,
-    "blocked_tx": 21753
+    "sent": 147776,
+    "delivered": 112823,
+    "failed": 34450,
+    "optouts": 217,
+    "blocked_tx": 21754
    }
   }
  },
@@ -89,7 +89,7 @@
     "whole": 22,
     "rated": 2970,
     "delivered": 2975,
-    "opened": 1308,
+    "opened": 1330,
     "clicked": 0,
     "unsub": 0,
     "bounced": 0,
@@ -97,7 +97,7 @@
    },
    "sms": {
     "sent": 2128,
-    "delivered": 1850,
+    "delivered": 1854,
     "failed": 262,
     "optouts": 1,
     "blocked_tx": 176
@@ -128,30 +128,30 @@
   },
   "to_date": {
    "email": {
-    "sent": 904,
+    "sent": 911,
     "emails": 6,
     "whole": 6,
-    "rated": 904,
-    "delivered": 910,
-    "opened": 378,
-    "clicked": 35,
+    "rated": 911,
+    "delivered": 917,
+    "opened": 394,
+    "clicked": 38,
     "unsub": 0,
     "bounced": 0,
-    "ghl_sent": 910
+    "ghl_sent": 917
    },
    "sms": {
-    "sent": 530,
-    "delivered": 463,
-    "failed": 65,
+    "sent": 637,
+    "delivered": 555,
+    "failed": 78,
     "optouts": 0,
-    "blocked_tx": 45
+    "blocked_tx": 54
    }
   }
  },
  "upsells": {
   "power_plan": {
-   "count": 89,
-   "base": 173,
+   "count": 90,
+   "base": 177,
    "price_per_month": 95,
    "billing_start": "2026-12-04"
   },
@@ -164,7 +164,7 @@
   }
  },
  "bring_your_brother": {
-  "to_date": 17,
+  "to_date": 20,
   "app": 1,
   "yesterday": 1,
   "app_yesterday": 0,
