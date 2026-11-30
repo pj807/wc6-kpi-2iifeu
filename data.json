@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "email_watermark": "2026-11-29T23:56:04.623Z",
+ "email_watermark": "2026-11-30T05:38:56.454Z",
  "update_times_et": [
   "01:00",
   "07:00",
@@ -9,10 +9,10 @@
  ],
  "today_so_far": {
   "date": "2026-11-29",
-  "tickets": 11,
-  "brothers": 4,
-  "emails": 22637,
-  "texts": 3699
+  "tickets": 15,
+  "brothers": 7,
+  "emails": 22653,
+  "texts": 3702
  },
  "ghl_links": {
   "promote": {
@@ -142,8 +142,8 @@
    }
   }
  },
- "generated_at": "2026-11-29T23:59+00:00",
- "as_of": "Nov 29, 6:59pm ET",
+ "generated_at": "2026-11-30T06:34+00:00",
+ "as_of": "Nov 30, 1:34am ET",
  "today": "2026-11-29",
  "yesterday": "2026-11-28",
  "campaign_start": "2026-10-12",
@@ -159,16 +159,16 @@
  },
  "email_whole_send_share": 0.95,
  "holders": {
-  "total": 197,
-  "paid": 174,
+  "total": 201,
+  "paid": 175,
   "comps": 3,
-  "brothers": 20,
+  "brothers": 23,
   "new_yesterday": 2,
   "new_paid_yesterday": 1,
   "new_brothers_yesterday": 1
  },
  "byb": {
-  "to_date": 20,
+  "to_date": 23,
   "app": 1,
   "yesterday": 1,
   "app_yesterday": 0,
@@ -184,16 +184,16 @@
   "seen": {}
  },
  "sales": {
-  "tickets": 174,
-  "revenue": 34626.0,
-  "total": 37656.0,
+  "tickets": 175,
+  "revenue": 34825.0,
+  "total": 37855.0,
   "credited": 133,
   "credited_revenue": 26467.0
  },
  "upsells": {
   "power_plan": {
-   "count": 90,
-   "base": 177,
+   "count": 92,
+   "base": 178,
    "price_per_month": 95,
    "billing_start": "2026-12-04"
   },
@@ -208,23 +208,23 @@
  "todate": {
   "promote": {
    "email": {
-    "sent": 825437,
+    "sent": 825525,
     "emails": 40,
     "whole": 40,
-    "rated": 825437,
-    "delivered": 815498,
-    "opened": 251307,
-    "clicked": 2242,
-    "unsub": 1019,
+    "rated": 825525,
+    "delivered": 815590,
+    "opened": 251993,
+    "clicked": 2246,
+    "unsub": 1029,
     "bounced": 4419,
-    "ghl_sent": 826249
+    "ghl_sent": 826341
    },
    "sms": {
-    "sent": 147776,
-    "delivered": 112823,
-    "failed": 34450,
-    "optouts": 217,
-    "blocked_tx": 21754
+    "sent": 147779,
+    "delivered": 112826,
+    "failed": 34451,
+    "optouts": 218,
+    "blocked_tx": 21755
    }
   },
   "post_ticket": {
@@ -234,7 +234,7 @@
     "whole": 22,
     "rated": 2970,
     "delivered": 2975,
-    "opened": 1330,
+    "opened": 1340,
     "clicked": 0,
     "unsub": 0,
     "bounced": 0,
@@ -250,21 +250,21 @@
   },
   "byb": {
    "email": {
-    "sent": 911,
+    "sent": 915,
     "emails": 6,
     "whole": 6,
-    "rated": 911,
-    "delivered": 917,
-    "opened": 394,
-    "clicked": 38,
+    "rated": 915,
+    "delivered": 921,
+    "opened": 401,
+    "clicked": 39,
     "unsub": 0,
     "bounced": 0,
-    "ghl_sent": 917
+    "ghl_sent": 921
    },
    "sms": {
     "sent": 637,
     "delivered": 555,
-    "failed": 78,
+    "failed": 79,
     "optouts": 0,
     "blocked_tx": 54
    }
@@ -273,23 +273,23 @@
  "summary": {
   "headline": {
    "big": "2 new tickets yesterday (1 paid + 1 brother)",
-   "sub": "197 ticket holders · $37,656 total sales ($34,626 tickets + $3,030 Business Bible) · 3 days to go",
+   "sub": "201 ticket holders · $37,855 total sales ($34,825 tickets + $3,030 Business Bible) · 3 days to go",
    "cmp": "paid vs 7-day average of 2.6/day: below",
-   "line": "2 new tickets yesterday (1 paid + 1 brother; 197 total, 3 days to go)"
+   "line": "2 new tickets yesterday (1 paid + 1 brother; 201 total, 3 days to go)"
   },
   "win": {
    "big": "Half of paid + comp ticket holders signed up for the app",
-   "sub": "90 of 177 (50.8%) signed up for the Power Plan. It's free until Dec 4, then $95/month: $8,550/month if they all stay.",
-   "line": "90 of 177 paid + comp ticket holders (50.8%) signed up for the Warrior App (free until Dec 4)"
+   "sub": "92 of 178 (51.7%) signed up for the Power Plan. It's free until Dec 4, then $95/month: $8,740/month if they all stay.",
+   "line": "92 of 178 paid + comp ticket holders (51.7%) signed up for the Warrior App (free until Dec 4)"
   },
   "watch": {
    "big": "Promote texts not delivered: 23.3%",
-   "sub": "Above the 5% limit: 34,450 of 147,776 texts not delivered to date. Yesterday: 17.3%. Main cause: 21,754 of 34,450 (63%) blocked by GHL's Texas SMS safeguard.",
-   "line": "promote texts not delivered 23.3% to date (34,450 of 147,776 texts not delivered), above 5%. Main cause: 21,754 of 34,450 (63%) blocked by GHL's Texas SMS safeguard."
+   "sub": "Above the 5% limit: 34,451 of 147,779 texts not delivered to date. Yesterday: 17.3%. Main cause: 21,755 of 34,451 (63%) blocked by GHL's Texas SMS safeguard.",
+   "line": "promote texts not delivered 23.3% to date (34,451 of 147,779 texts not delivered), above 5%. Main cause: 21,755 of 34,451 (63%) blocked by GHL's Texas SMS safeguard."
   }
  },
- "report": "WarriorCon 6 — report for Nov 28 (updated Nov 29, 7:01am ET)\n\nSUMMARY\n• 2 new tickets yesterday (1 paid + 1 brother; 197 total, 3 days to go)\n• Win: 90 of 177 paid + comp ticket holders (50.8%) signed up for the Warrior App (free until Dec 4)\n• Watch: promote texts not delivered 23.3% to date (34,450 of 147,776 texts not delivered), above 5%. Main cause: 21,754 of 34,450 (63%) blocked by GHL's Texas SMS safeguard.\n\nLEFT TO SEND (until Dec 2)\nPromote: 2 emails · 2 texts — next: Mon Nov 30, 6:00am ET\nTicket holders: 1 email · 1 text — next: Mon Nov 30, 11:30am ET\nBring Your Brother: 0 emails · 0 texts — next: nothing planned\n\nTICKET HOLDERS: 197 (174 paid + 3 comps + 20 brothers) · 2 new yesterday\nRefunds: 0 to date\n$37,656 total sales ($34,626 tickets + $3,030 Business Bible)\n133 of 174 tickets were bought within 48 hrs of an email/text\n\nBRING YOUR BROTHER (free friend tickets)\nYesterday: 1 claimed · 0 added the Warrior App\nTo date: 20 claimed · 1 added the Warrior App (5%)\n\nPROMOTE (non-ticket holders)\nYesterday — Email: 22,344 sent · 25.8% open · 0.2% click\nYesterday — SMS: 3,479 sent · 82.2% delivered\nTo date — Email: 825,437 sent · 30.8% open · 0.3% click\nTo date — SMS: 147,776 sent · 76.3% delivered\n\nPOST-TICKET SEDUCTION (ticket holders)\nYesterday — Email: 162 sent · 42.0% open\nYesterday — SMS: 126 sent · 85.7% delivered\nTo date — Email: 2,970 sent · 44.7% open\nTo date — SMS: 2,128 sent · 87.1% delivered\n\nBRING YOUR BROTHER INVITES (ticket holders)\nYesterday — Email: 156 sent · 40.6% open\nYesterday — SMS: 106 sent · 87.7% delivered\nTo date — Email: 911 sent · 43.0% open\nTo date — SMS: 637 sent · 87.1% delivered\n\nUPSELLS\nWarrior App (Power Plan): 90 · 50.8% of paid + comp ticket holders\nBusiness Bible: 28 sales · $3,030 · bought by 27 of 174 paid buyers (15.5%)\n(Texts have no open rate.)",
- "report_as_of": "Nov 29, 6:59pm ET",
+ "report": "WarriorCon 6 — report for Nov 28 (updated Nov 29, 7:01am ET)\n\nSUMMARY\n• 2 new tickets yesterday (1 paid + 1 brother; 201 total, 3 days to go)\n• Win: 92 of 178 paid + comp ticket holders (51.7%) signed up for the Warrior App (free until Dec 4)\n• Watch: promote texts not delivered 23.3% to date (34,451 of 147,779 texts not delivered), above 5%. Main cause: 21,755 of 34,451 (63%) blocked by GHL's Texas SMS safeguard.\n\nLEFT TO SEND (until Dec 2)\nPromote: 2 emails · 2 texts — next: Mon Nov 30, 6:00am ET\nTicket holders: 1 email · 1 text — next: Mon Nov 30, 11:30am ET\nBring Your Brother: 0 emails · 0 texts — next: nothing planned\n\nTICKET HOLDERS: 201 (175 paid + 3 comps + 23 brothers) · 2 new yesterday\nRefunds: 0 to date\n$37,855 total sales ($34,825 tickets + $3,030 Business Bible)\n133 of 175 tickets were bought within 48 hrs of an email/text\n\nBRING YOUR BROTHER (free friend tickets)\nYesterday: 1 claimed · 0 added the Warrior App\nTo date: 23 claimed · 1 added the Warrior App (4%)\n\nPROMOTE (non-ticket holders)\nYesterday — Email: 22,344 sent · 25.8% open · 0.2% click\nYesterday — SMS: 3,479 sent · 82.2% delivered\nTo date — Email: 825,525 sent · 30.9% open · 0.3% click\nTo date — SMS: 147,779 sent · 76.3% delivered\n\nPOST-TICKET SEDUCTION (ticket holders)\nYesterday — Email: 162 sent · 42.0% open\nYesterday — SMS: 126 sent · 85.7% delivered\nTo date — Email: 2,970 sent · 45.0% open\nTo date — SMS: 2,128 sent · 87.1% delivered\n\nBRING YOUR BROTHER INVITES (ticket holders)\nYesterday — Email: 156 sent · 40.6% open\nYesterday — SMS: 106 sent · 87.7% delivered\nTo date — Email: 915 sent · 43.5% open\nTo date — SMS: 637 sent · 87.1% delivered\n\nUPSELLS\nWarrior App (Power Plan): 92 · 51.7% of paid + comp ticket holders\nBusiness Bible: 28 sales · $3,030 · bought by 27 of 175 paid buyers (15.4%)\n(Texts have no open rate.)",
+ "report_as_of": "Nov 30, 1:34am ET",
  "left": {
   "until": "2026-12-02",
   "plan_read_at": "2026-11-25",
@@ -1087,12 +1087,12 @@
   },
   {
    "d": "2026-11-29",
-   "tk": 7,
-   "tkr": 1393.0,
-   "pp": 3,
+   "tk": 8,
+   "tkr": 1592.0,
+   "pp": 5,
    "bb": 1,
    "bbr": 105.0,
-   "br": 4,
+   "br": 7,
    "bpp": 0
   }
  ],
@@ -1108,7 +1108,7 @@
    ],
    "day": "2026-10-18",
    "sent": 23086,
-   "wrong_audience": 34,
+   "wrong_audience": 36,
    "days": {
     "2026-10-18": [
      22724,
@@ -1490,7 +1490,7 @@
     ],
     "2026-11-29": [
      4,
-     4,
+     6,
      0,
      0,
      0,
@@ -1516,9 +1516,9 @@
    "ticket_revenue": 1990.0,
    "no_links": false,
    "main_at": "2026-10-18T10:00:01.618Z",
-   "ghl_sent": 23120,
-   "delivered": 23018,
-   "opened": 7791,
+   "ghl_sent": 23122,
+   "delivered": 23020,
+   "opened": 7792,
    "clicked": 145,
    "unsub": 28,
    "bounced": 101,
@@ -1617,7 +1617,7 @@
     "0.0 Email 3"
    ],
    "day": "2026-10-20",
-   "sent": 23014,
+   "sent": 23015,
    "wrong_audience": 44,
    "days": {
     "2026-10-20": [
@@ -1981,7 +1981,7 @@
      0
     ],
     "2026-11-29": [
-     2,
+     3,
      0,
      0,
      0,
@@ -2000,9 +2000,9 @@
    "ticket_revenue": 597.0,
    "no_links": false,
    "main_at": "2026-10-20T10:03:56.417Z",
-   "ghl_sent": 23058,
-   "delivered": 22963,
-   "opened": 7863,
+   "ghl_sent": 23059,
+   "delivered": 22964,
+   "opened": 7864,
    "clicked": 82,
    "unsub": 27,
    "bounced": 94,
@@ -2434,7 +2434,7 @@
    "main_at": "2026-10-21T10:04:14.763Z",
    "ghl_sent": 23037,
    "delivered": 22938,
-   "opened": 7611,
+   "opened": 7612,
    "clicked": 76,
    "unsub": 26,
    "bounced": 95,
@@ -2485,7 +2485,7 @@
     "0.0 Email 5"
    ],
    "day": "2026-10-22",
-   "sent": 22966,
+   "sent": 22968,
    "wrong_audience": 54,
    "days": {
     "2026-10-22": [
@@ -2831,7 +2831,7 @@
      0
     ],
     "2026-11-29": [
-     2,
+     4,
      1,
      0,
      0,
@@ -2850,9 +2850,9 @@
    "ticket_revenue": 398.0,
    "no_links": false,
    "main_at": "2026-10-22T10:04:17.365Z",
-   "ghl_sent": 23020,
-   "delivered": 22927,
-   "opened": 7683,
+   "ghl_sent": 23022,
+   "delivered": 22929,
+   "opened": 7684,
    "clicked": 68,
    "unsub": 43,
    "bounced": 91,
@@ -2904,7 +2904,7 @@
    ],
    "day": "2026-10-23",
    "sent": 22945,
-   "wrong_audience": 53,
+   "wrong_audience": 55,
    "days": {
     "2026-10-23": [
      22615,
@@ -3241,7 +3241,7 @@
     ],
     "2026-11-29": [
      3,
-     3,
+     5,
      0,
      0,
      0,
@@ -3254,8 +3254,8 @@
    "ticket_revenue": 0,
    "no_links": false,
    "main_at": "2026-10-23T10:04:20.304Z",
-   "ghl_sent": 22998,
-   "delivered": 22905,
+   "ghl_sent": 23000,
+   "delivered": 22907,
    "opened": 7668,
    "clicked": 61,
    "unsub": 41,
@@ -3716,7 +3716,7 @@
     "0.0 Email 8"
    ],
    "day": "2026-10-25",
-   "sent": 22905,
+   "sent": 22906,
    "wrong_audience": 53,
    "days": {
     "2026-10-25": [
@@ -4035,7 +4035,7 @@
      0
     ],
     "2026-11-29": [
-     1,
+     2,
      0,
      0,
      0,
@@ -4058,9 +4058,9 @@
    "ticket_revenue": 398.0,
    "no_links": false,
    "main_at": "2026-10-25T10:04:26.584Z",
-   "ghl_sent": 22958,
-   "delivered": 22853,
-   "opened": 7718,
+   "ghl_sent": 22959,
+   "delivered": 22854,
+   "opened": 7719,
    "clicked": 74,
    "unsub": 35,
    "bounced": 97,
@@ -4498,7 +4498,7 @@
     "0.0 Email 10"
    ],
    "day": "2026-10-27",
-   "sent": 22874,
+   "sent": 22876,
    "wrong_audience": 56,
    "days": {
     "2026-10-27": [
@@ -4799,7 +4799,7 @@
      0
     ],
     "2026-11-29": [
-     1,
+     2,
      0,
      0,
      0,
@@ -4818,9 +4818,9 @@
    "ticket_revenue": 597.0,
    "no_links": false,
    "main_at": "2026-10-27T10:04:35.023Z",
-   "ghl_sent": 22930,
-   "delivered": 22827,
-   "opened": 7270,
+   "ghl_sent": 22932,
+   "delivered": 22829,
+   "opened": 7271,
    "clicked": 78,
    "unsub": 45,
    "bounced": 100,
@@ -4880,7 +4880,7 @@
     "0.0 Email 11"
    ],
    "day": "2026-10-28",
-   "sent": 22854,
+   "sent": 22855,
    "wrong_audience": 65,
    "days": {
     "2026-10-27": [
@@ -5181,7 +5181,7 @@
      0
     ],
     "2026-11-29": [
-     6,
+     7,
      0,
      0,
      0,
@@ -5200,8 +5200,8 @@
    "ticket_revenue": 995.0,
    "no_links": false,
    "main_at": "2026-10-28T10:03:02.713Z",
-   "ghl_sent": 22919,
-   "delivered": 22811,
+   "ghl_sent": 22920,
+   "delivered": 22812,
    "opened": 7322,
    "clicked": 75,
    "unsub": 32,
@@ -5258,7 +5258,7 @@
     "0.0 Email 12"
    ],
    "day": "2026-10-29",
-   "sent": 22856,
+   "sent": 22858,
    "wrong_audience": 72,
    "days": {
     "2026-10-27": [
@@ -5559,7 +5559,7 @@
      0
     ],
     "2026-11-29": [
-     4,
+     6,
      0,
      0,
      0,
@@ -5578,9 +5578,9 @@
    "ticket_revenue": 199.0,
    "no_links": false,
    "main_at": "2026-10-29T10:05:42.970Z",
-   "ghl_sent": 22928,
-   "delivered": 22820,
-   "opened": 7441,
+   "ghl_sent": 22930,
+   "delivered": 22822,
+   "opened": 7442,
    "clicked": 66,
    "unsub": 31,
    "bounced": 102,
@@ -6005,7 +6005,7 @@
     "0.0 Email 14"
    ],
    "day": "2026-10-31",
-   "sent": 22804,
+   "sent": 22806,
    "wrong_audience": 77,
    "days": {
     "2026-10-27": [
@@ -6286,6 +6286,15 @@
      0,
      0,
      0
+    ],
+    "2026-11-29": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
     ]
    },
    "credit": {
@@ -6302,8 +6311,8 @@
    "ticket_revenue": 1592.0,
    "no_links": false,
    "main_at": "2026-10-31T10:05:48.064Z",
-   "ghl_sent": 22881,
-   "delivered": 22756,
+   "ghl_sent": 22883,
+   "delivered": 22758,
    "opened": 7648,
    "clicked": 127,
    "unsub": 48,
@@ -6703,7 +6712,7 @@
     "0.1 Email 15"
    ],
    "day": "2026-11-03",
-   "sent": 22774,
+   "sent": 22777,
    "wrong_audience": 1,
    "days": {
     "2026-10-28": [
@@ -6851,7 +6860,7 @@
      0
     ],
     "2026-11-29": [
-     4,
+     6,
      0,
      0,
      0,
@@ -6870,9 +6879,9 @@
    "ticket_revenue": 597.0,
    "no_links": false,
    "main_at": "2026-11-03T12:07:26.739Z",
-   "ghl_sent": 22775,
-   "delivered": 22640,
-   "opened": 7173,
+   "ghl_sent": 22778,
+   "delivered": 22643,
+   "opened": 7174,
    "clicked": 84,
    "unsub": 29,
    "bounced": 127,
@@ -7469,7 +7478,7 @@
     "0.2 Email 20"
    ],
    "day": "2026-11-09",
-   "sent": 22658,
+   "sent": 22661,
    "wrong_audience": 0,
    "days": {
     "2026-11-03": [
@@ -7505,9 +7514,9 @@
    "ticket_revenue": 398.0,
    "no_links": false,
    "main_at": "2026-11-09T14:34:43.011Z",
-   "ghl_sent": 22658,
-   "delivered": 22526,
-   "opened": 6572,
+   "ghl_sent": 22661,
+   "delivered": 22529,
+   "opened": 6575,
    "clicked": 68,
    "unsub": 23,
    "bounced": 130,
@@ -7610,7 +7619,7 @@
     "0.2 Email 21"
    ],
    "day": "2026-11-10",
-   "sent": 22636,
+   "sent": 22640,
    "wrong_audience": 4,
    "days": {
     "2026-11-03": [
@@ -7651,9 +7660,9 @@
    "ticket_revenue": 199.0,
    "no_links": false,
    "main_at": "2026-11-10T11:00:01.545Z",
-   "ghl_sent": 22640,
-   "delivered": 22523,
-   "opened": 7029,
+   "ghl_sent": 22644,
+   "delivered": 22527,
+   "opened": 7033,
    "clicked": 68,
    "unsub": 31,
    "bounced": 117,
@@ -7776,7 +7785,7 @@
     "0.2 Email 22"
    ],
    "day": "2026-11-11",
-   "sent": 22621,
+   "sent": 22622,
    "wrong_audience": 4,
    "days": {
     "2026-11-03": [
@@ -7826,9 +7835,9 @@
    "ticket_revenue": 398.0,
    "no_links": false,
    "main_at": "2026-11-11T11:00:01.583Z",
-   "ghl_sent": 22625,
-   "delivered": 22497,
-   "opened": 7055,
+   "ghl_sent": 22626,
+   "delivered": 22498,
+   "opened": 7056,
    "clicked": 53,
    "unsub": 28,
    "bounced": 122,
@@ -7992,7 +8001,7 @@
     "0.2 Email 23"
    ],
    "day": "2026-11-12",
-   "sent": 22596,
+   "sent": 22601,
    "wrong_audience": 4,
    "days": {
     "2026-11-10": [
@@ -8024,9 +8033,9 @@
    "ticket_revenue": 199.0,
    "no_links": false,
    "main_at": "2026-11-12T11:00:01.769Z",
-   "ghl_sent": 22600,
-   "delivered": 22476,
-   "opened": 7186,
+   "ghl_sent": 22605,
+   "delivered": 22481,
+   "opened": 7191,
    "clicked": 53,
    "unsub": 33,
    "bounced": 124,
@@ -8197,7 +8206,7 @@
     "0.2 Email 24"
    ],
    "day": "2026-11-13",
-   "sent": 22588,
+   "sent": 22594,
    "wrong_audience": 4,
    "days": {
     "2026-11-10": [
@@ -8224,9 +8233,9 @@
    "ticket_revenue": 0,
    "no_links": false,
    "main_at": "2026-11-13T11:00:01.673Z",
-   "ghl_sent": 22592,
-   "delivered": 22465,
-   "opened": 6881,
+   "ghl_sent": 22598,
+   "delivered": 22471,
+   "opened": 6887,
    "clicked": 48,
    "unsub": 22,
    "bounced": 127,
@@ -8443,7 +8452,7 @@
     "0.2 Email 25"
    ],
    "day": "2026-11-14",
-   "sent": 22589,
+   "sent": 22592,
    "wrong_audience": 4,
    "days": {
     "2026-11-10": [
@@ -8470,9 +8479,9 @@
    "ticket_revenue": 0,
    "no_links": false,
    "main_at": "2026-11-14T11:00:01.696Z",
-   "ghl_sent": 22593,
-   "delivered": 22458,
-   "opened": 6950,
+   "ghl_sent": 22596,
+   "delivered": 22461,
+   "opened": 6953,
    "clicked": 40,
    "unsub": 31,
    "bounced": 133,
@@ -8684,7 +8693,7 @@
     "0.2 Email 26"
    ],
    "day": "2026-11-15",
-   "sent": 22577,
+   "sent": 22582,
    "wrong_audience": 4,
    "days": {
     "2026-11-10": [
@@ -8716,9 +8725,9 @@
    "ticket_revenue": 199.0,
    "no_links": false,
    "main_at": "2026-11-15T11:00:01.615Z",
-   "ghl_sent": 22581,
-   "delivered": 22447,
-   "opened": 7018,
+   "ghl_sent": 22586,
+   "delivered": 22452,
+   "opened": 7023,
    "clicked": 44,
    "unsub": 26,
    "bounced": 134,
@@ -8935,7 +8944,7 @@
     "0.2 Email 27"
    ],
    "day": "2026-11-16",
-   "sent": 22563,
+   "sent": 22569,
    "wrong_audience": 4,
    "days": {
     "2026-11-10": [
@@ -8967,9 +8976,9 @@
    "ticket_revenue": 199.0,
    "no_links": false,
    "main_at": "2026-11-16T11:00:01.618Z",
-   "ghl_sent": 22567,
-   "delivered": 22425,
-   "opened": 7029,
+   "ghl_sent": 22573,
+   "delivered": 22431,
+   "opened": 7035,
    "clicked": 41,
    "unsub": 34,
    "bounced": 141,
@@ -9181,7 +9190,7 @@
     "0.2 Email 28"
    ],
    "day": "2026-11-17",
-   "sent": 22550,
+   "sent": 22553,
    "wrong_audience": 4,
    "days": {
     "2026-11-10": [
@@ -9213,9 +9222,9 @@
    "ticket_revenue": 199.0,
    "no_links": false,
    "main_at": "2026-11-17T11:00:01.627Z",
-   "ghl_sent": 22554,
-   "delivered": 22420,
-   "opened": 6916,
+   "ghl_sent": 22557,
+   "delivered": 22423,
+   "opened": 6919,
    "clicked": 50,
    "unsub": 29,
    "bounced": 133,
@@ -9278,7 +9287,7 @@
     "0.2 SMS 14 - Nov 17 - 11:30 AM ET (wc-day31)"
    ],
    "day": "2026-11-17",
-   "sent": 3572,
+   "sent": 3573,
    "wrong_audience": 0,
    "days": {
     "2026-11-17": [
@@ -9343,6 +9352,15 @@
      0,
      0,
      1
+    ],
+    "2026-11-29": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1
     ]
    },
    "credit": {},
@@ -9351,8 +9369,8 @@
    "no_links": false,
    "main_at": "2026-11-17T16:32:07.307Z",
    "delivered": 2940,
-   "failed": 608,
-   "blocked_tx": 530,
+   "failed": 609,
+   "blocked_tx": 531,
    "optouts": 2,
    "replies": 3
   },
@@ -9400,7 +9418,7 @@
     "0.2 Email 29"
    ],
    "day": "2026-11-18",
-   "sent": 22552,
+   "sent": 22561,
    "wrong_audience": 4,
    "days": {
     "2026-11-16": [
@@ -9427,9 +9445,9 @@
    "ticket_revenue": 0,
    "no_links": false,
    "main_at": "2026-11-18T11:00:01.505Z",
-   "ghl_sent": 22556,
-   "delivered": 22382,
-   "opened": 6885,
+   "ghl_sent": 22565,
+   "delivered": 22391,
+   "opened": 6894,
    "clicked": 28,
    "unsub": 30,
    "bounced": 169,
@@ -9614,7 +9632,7 @@
     "0.2 Email 30"
    ],
    "day": "2026-11-19",
-   "sent": 22578,
+   "sent": 22584,
    "wrong_audience": 4,
    "days": {
     "2026-11-16": [
@@ -9641,9 +9659,9 @@
    "ticket_revenue": 0,
    "no_links": false,
    "main_at": "2026-11-19T11:00:01.679Z",
-   "ghl_sent": 22582,
-   "delivered": 22444,
-   "opened": 6702,
+   "ghl_sent": 22588,
+   "delivered": 22450,
+   "opened": 6708,
    "clicked": 46,
    "unsub": 28,
    "bounced": 135,
@@ -9833,7 +9851,7 @@
     "0.2 Email 31"
    ],
    "day": "2026-11-20",
-   "sent": 22573,
+   "sent": 22580,
    "wrong_audience": 4,
    "days": {
     "2026-11-16": [
@@ -9860,11 +9878,11 @@
    "ticket_revenue": 0,
    "no_links": false,
    "main_at": "2026-11-20T11:00:01.982Z",
-   "ghl_sent": 22577,
-   "delivered": 22431,
-   "opened": 6642,
+   "ghl_sent": 22584,
+   "delivered": 22438,
+   "opened": 6649,
    "clicked": 42,
-   "unsub": 24,
+   "unsub": 25,
    "bounced": 141,
    "complaints": 0,
    "share_main": 1.0
@@ -10052,7 +10070,7 @@
     "0.2 Email 32"
    ],
    "day": "2026-11-21",
-   "sent": 22639,
+   "sent": 22644,
    "wrong_audience": 4,
    "days": {
     "2026-11-16": [
@@ -10079,11 +10097,11 @@
    "ticket_revenue": 0,
    "no_links": false,
    "main_at": "2026-11-21T11:00:01.705Z",
-   "ghl_sent": 22643,
-   "delivered": 22504,
-   "opened": 6558,
+   "ghl_sent": 22648,
+   "delivered": 22509,
+   "opened": 6563,
    "clicked": 45,
-   "unsub": 24,
+   "unsub": 25,
    "bounced": 139,
    "complaints": 0,
    "share_main": 1.0
@@ -10266,7 +10284,7 @@
     "0.2 Email 33"
    ],
    "day": "2026-11-22",
-   "sent": 22731,
+   "sent": 22737,
    "wrong_audience": 4,
    "days": {
     "2026-11-16": [
@@ -10298,11 +10316,11 @@
    "ticket_revenue": 199.0,
    "no_links": false,
    "main_at": "2026-11-22T11:00:01.491Z",
-   "ghl_sent": 22735,
-   "delivered": 22586,
-   "opened": 6778,
+   "ghl_sent": 22741,
+   "delivered": 22592,
+   "opened": 6784,
    "clicked": 39,
-   "unsub": 17,
+   "unsub": 18,
    "bounced": 145,
    "complaints": 0,
    "share_main": 1.0
@@ -10481,7 +10499,7 @@
     "0.2 Email 34"
    ],
    "day": "2026-11-23",
-   "sent": 23173,
+   "sent": 23178,
    "wrong_audience": 4,
    "days": {
     "2026-11-23": [
@@ -10499,11 +10517,11 @@
    "ticket_revenue": 0,
    "no_links": false,
    "main_at": "2026-11-23T11:00:01.571Z",
-   "ghl_sent": 23177,
-   "delivered": 23009,
-   "opened": 6701,
+   "ghl_sent": 23182,
+   "delivered": 23014,
+   "opened": 6706,
    "clicked": 43,
-   "unsub": 23,
+   "unsub": 24,
    "bounced": 147,
    "complaints": 0,
    "share_main": 1.0
@@ -10694,9 +10712,9 @@
    "main_at": "2026-11-24T11:00:01.601Z",
    "ghl_sent": 30483,
    "delivered": 24148,
-   "opened": 5352,
+   "opened": 5359,
    "clicked": 35,
-   "unsub": 14,
+   "unsub": 15,
    "bounced": 160,
    "complaints": 1,
    "flag": "Check subject",
@@ -10758,7 +10776,7 @@
     "1.05 Email - Nov 24 Bring a Brother"
    ],
    "day": "2026-11-24",
-   "sent": 168,
+   "sent": 172,
    "wrong_audience": 1,
    "days": {
     "2026-11-24": [
@@ -10807,7 +10825,7 @@
      0
     ],
     "2026-11-29": [
-     11,
+     15,
      0,
      0,
      0,
@@ -10821,14 +10839,14 @@
    "ticket_revenue": 0,
    "no_links": false,
    "main_at": "2026-11-24T16:53:32.656Z",
-   "ghl_sent": 169,
-   "delivered": 169,
-   "opened": 89,
+   "ghl_sent": 173,
+   "delivered": 173,
+   "opened": 92,
    "clicked": 18,
    "unsub": 0,
    "bounced": 0,
    "complaints": 0,
-   "share_main": 0.833
+   "share_main": 0.814
   },
   {
    "id": "60b10385",
@@ -10874,7 +10892,7 @@
     "0.2 SMS 21 - Nov 24 - 11:30 AM ET (wc-pm24)"
    ],
    "day": "2026-11-24",
-   "sent": 3495,
+   "sent": 3496,
    "wrong_audience": 0,
    "days": {
     "2026-11-24": [
@@ -10903,6 +10921,15 @@
      0,
      0,
      0
+    ],
+    "2026-11-29": [
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
     ]
    },
    "credit": {
@@ -10915,7 +10942,7 @@
    "ticket_revenue": 199.0,
    "no_links": false,
    "main_at": "2026-11-24T16:32:58.450Z",
-   "delivered": 2855,
+   "delivered": 2856,
    "failed": 603,
    "blocked_tx": 528,
    "optouts": 8,
@@ -10985,9 +11012,9 @@
    "main_at": "2026-11-25T11:00:01.682Z",
    "ghl_sent": 22348,
    "delivered": 22171,
-   "opened": 6421,
+   "opened": 6434,
    "clicked": 56,
-   "unsub": 19,
+   "unsub": 21,
    "bounced": 144,
    "complaints": 1,
    "share_main": 1.0
@@ -11031,7 +11058,7 @@
    "main_at": "2026-11-25T16:30:03.009Z",
    "ghl_sent": 148,
    "delivered": 148,
-   "opened": 67,
+   "opened": 68,
    "clicked": 0,
    "unsub": 0,
    "bounced": 0,
@@ -11068,7 +11095,7 @@
    "main_at": "2026-11-25T11:00:04.255Z",
    "ghl_sent": 142,
    "delivered": 142,
-   "opened": 59,
+   "opened": 60,
    "clicked": 2,
    "unsub": 0,
    "bounced": 0,
@@ -11235,9 +11262,9 @@
    "main_at": "2026-11-26T11:00:01.533Z",
    "ghl_sent": 22328,
    "delivered": 22185,
-   "opened": 6259,
+   "opened": 6293,
    "clicked": 48,
-   "unsub": 18,
+   "unsub": 20,
    "bounced": 141,
    "complaints": 1,
    "share_main": 1.0
@@ -11272,7 +11299,7 @@
    "main_at": "2026-11-26T16:30:01.618Z",
    "ghl_sent": 152,
    "delivered": 152,
-   "opened": 59,
+   "opened": 60,
    "clicked": 0,
    "unsub": 0,
    "bounced": 0,
@@ -11360,7 +11387,7 @@
     "0.2 SMS 23 - Nov 26 - 11:30 AM ET (wc-pm26)"
    ],
    "day": "2026-11-26",
-   "sent": 3481,
+   "sent": 3482,
    "wrong_audience": 0,
    "days": {
     "2026-11-26": [
@@ -11382,9 +11409,9 @@
      1
     ],
     "2026-11-29": [
-     2,
+     3,
      0,
-     2,
+     3,
      0,
      0,
      0,
@@ -11396,7 +11423,7 @@
    "ticket_revenue": 0,
    "no_links": false,
    "main_at": "2026-11-26T16:33:04.443Z",
-   "delivered": 2869,
+   "delivered": 2870,
    "failed": 600,
    "blocked_tx": 527,
    "optouts": 3,
@@ -11471,7 +11498,7 @@
    "main_at": "2026-11-27T11:00:01.688Z",
    "ghl_sent": 22312,
    "delivered": 22162,
-   "opened": 5773,
+   "opened": 5826,
    "clicked": 50,
    "unsub": 12,
    "bounced": 149,
@@ -11508,7 +11535,7 @@
    "main_at": "2026-11-27T16:30:02.196Z",
    "ghl_sent": 158,
    "delivered": 158,
-   "opened": 73,
+   "opened": 74,
    "clicked": 0,
    "unsub": 0,
    "bounced": 0,
@@ -11693,8 +11720,8 @@
    "main_at": "2026-11-28T11:00:01.628Z",
    "ghl_sent": 22299,
    "delivered": 22156,
-   "opened": 5888,
-   "clicked": 53,
+   "opened": 5998,
+   "clicked": 55,
    "unsub": 19,
    "bounced": 137,
    "complaints": 1,
@@ -11730,7 +11757,7 @@
    "main_at": "2026-11-28T16:30:01.961Z",
    "ghl_sent": 162,
    "delivered": 162,
-   "opened": 72,
+   "opened": 74,
    "clicked": 0,
    "unsub": 0,
    "bounced": 0,
@@ -11767,7 +11794,7 @@
    "main_at": "2026-11-28T11:00:07.745Z",
    "ghl_sent": 155,
    "delivered": 155,
-   "opened": 65,
+   "opened": 66,
    "clicked": 2,
    "unsub": 0,
    "bounced": 0,
@@ -11925,9 +11952,9 @@
    "main_at": "2026-11-29T11:00:01.675Z",
    "ghl_sent": 22275,
    "delivered": 22140,
-   "opened": 4962,
-   "clicked": 53,
-   "unsub": 10,
+   "opened": 5349,
+   "clicked": 55,
+   "unsub": 11,
    "bounced": 135,
    "complaints": 2,
    "share_main": 1.0
@@ -11962,7 +11989,7 @@
    "main_at": "2026-11-29T16:30:02.861Z",
    "ghl_sent": 166,
    "delivered": 166,
-   "opened": 60,
+   "opened": 65,
    "clicked": 0,
    "unsub": 0,
    "bounced": 0,
@@ -11999,8 +12026,8 @@
    "main_at": "2026-11-29T11:00:04.171Z",
    "ghl_sent": 158,
    "delivered": 158,
-   "opened": 57,
-   "clicked": 2,
+   "opened": 59,
+   "clicked": 3,
    "unsub": 0,
    "bounced": 0,
    "complaints": 0,
@@ -12056,10 +12083,10 @@
     "2026-11-29": [
      3452,
      0,
-     2835,
+     2836,
      597,
+     5,
      4,
-     3,
      526
     ]
    },
@@ -12073,11 +12100,11 @@
    "ticket_revenue": 597.0,
    "no_links": false,
    "main_at": "2026-11-29T16:33:26.696Z",
-   "delivered": 2835,
+   "delivered": 2836,
    "failed": 597,
    "blocked_tx": 526,
-   "optouts": 4,
-   "replies": 3
+   "optouts": 5,
+   "replies": 4
   },
   {
    "id": "d8da64f8",
@@ -12096,9 +12123,9 @@
      107,
      1,
      92,
-     13,
+     14,
      0,
-     2,
+     3,
      9
     ]
    },
@@ -12108,10 +12135,10 @@
    "no_links": false,
    "main_at": "2026-11-29T21:00:02.386Z",
    "delivered": 92,
-   "failed": 13,
+   "failed": 14,
    "blocked_tx": 9,
    "optouts": 0,
-   "replies": 2
+   "replies": 3
   },
   {
    "id": "601f8392",
