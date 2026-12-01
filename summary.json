@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "as_of": "Nov 30, 5:19pm ET",
+ "as_of": "Nov 30, 7:05pm ET",
  "yesterday": "2026-11-29",
  "ticket_holders": {
   "total": 226,
@@ -13,8 +13,8 @@
  },
  "summary": {
   "headline": "16 new tickets yesterday (9 paid + 7 brothers; 226 total, 2 days to go)",
-  "win": "103 of 195 paid + comp ticket holders (52.8%) signed up for the Warrior App (free until Dec 4)",
-  "watch": "promote texts not delivered 23.2% to date (35,051 of 151,225 texts not delivered), above 5%. Main cause: 22,282 of 35,051 (64%) blocked by GHL's Texas SMS safeguard."
+  "win": "104 of 195 paid + comp ticket holders (53.3%) signed up for the Warrior App (free until Dec 4)",
+  "watch": "promote texts not delivered 23.2% to date (35,051 of 151,227 texts not delivered), above 5%. Main cause: 22,282 of 35,051 (64%) blocked by GHL's Texas SMS safeguard."
  },
  "promote": {
   "yesterday": {
@@ -40,20 +40,20 @@
   },
   "to_date": {
    "email": {
-    "sent": 847993,
+    "sent": 848021,
     "emails": 41,
     "whole": 41,
-    "rated": 847993,
-    "delivered": 837907,
-    "opened": 258230,
+    "rated": 848021,
+    "delivered": 837937,
+    "opened": 258396,
     "clicked": 2301,
-    "unsub": 1052,
+    "unsub": 1060,
     "bounced": 4562,
-    "ghl_sent": 848823
+    "ghl_sent": 848853
    },
    "sms": {
-    "sent": 151225,
-    "delivered": 115646,
+    "sent": 151227,
+    "delivered": 115650,
     "failed": 35051,
     "optouts": 223,
     "blocked_tx": 22282
@@ -89,7 +89,7 @@
     "whole": 23,
     "rated": 3150,
     "delivered": 3154,
-    "opened": 1435,
+    "opened": 1436,
     "clicked": 32,
     "unsub": 0,
     "bounced": 0,
@@ -133,8 +133,8 @@
     "whole": 7,
     "rated": 1096,
     "delivered": 1104,
-    "opened": 486,
-    "clicked": 44,
+    "opened": 487,
+    "clicked": 45,
     "unsub": 0,
     "bounced": 0,
     "ghl_sent": 1104
@@ -150,16 +150,16 @@
  },
  "upsells": {
   "power_plan": {
-   "count": 103,
+   "count": 104,
    "base": 195,
    "price_per_month": 95,
    "billing_start": "2026-12-04",
    "checkout_page": {
     "live_since": "2026-11-29",
     "url": "warriorcon6.com/warrior-ai-checkout",
-    "holders": 3,
+    "holders": 4,
     "no_ticket": 0,
-    "total": 3,
+    "total": 4,
     "yesterday_holders": 0,
     "yesterday_no_ticket": 0
    }
