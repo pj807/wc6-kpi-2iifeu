@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "as_of": "Dec 4, 1:06pm ET",
+ "as_of": "Dec 4, 7:09pm ET",
  "yesterday": "2026-12-03",
  "ticket_holders": {
   "total": 334,
@@ -14,7 +14,7 @@
  "summary": {
   "headline": "6 new tickets yesterday (4 paid + 2 brothers; 334 total, 0 days to go)",
   "win": "170 of 266 paid + comp ticket holders (63.9%) signed up for the Warrior App (free until Dec 4)",
-  "watch": "promote texts not delivered 23.1% to date (35,666 of 154,698 texts not delivered), above 5%. Main cause: 22,821 of 35,666 (64%) blocked by GHL's Texas SMS safeguard."
+  "watch": "promote texts not delivered 23.1% to date (35,670 of 154,705 texts not delivered), above 5%. Main cause: 22,823 of 35,670 (64%) blocked by GHL's Texas SMS safeguard."
  },
  "promote": {
   "yesterday": {
@@ -32,23 +32,23 @@
   },
   "to_date": {
    "email": {
-    "sent": 871212,
+    "sent": 871291,
     "emails": 42,
     "whole": 42,
-    "rated": 871212,
-    "delivered": 861150,
-    "opened": 267594,
-    "clicked": 2419,
-    "unsub": 1156,
+    "rated": 871291,
+    "delivered": 861248,
+    "opened": 267725,
+    "clicked": 2420,
+    "unsub": 1157,
     "bounced": 4708,
-    "ghl_sent": 872219
+    "ghl_sent": 872315
    },
    "sms": {
-    "sent": 154698,
-    "delivered": 118489,
-    "failed": 35666,
+    "sent": 154705,
+    "delivered": 118492,
+    "failed": 35670,
     "optouts": 227,
-    "blocked_tx": 22821
+    "blocked_tx": 22823
    }
   }
  },
@@ -65,22 +65,22 @@
   },
   "to_date": {
    "email": {
-    "sent": 3425,
+    "sent": 3426,
     "emails": 25,
     "whole": 25,
-    "rated": 3425,
-    "delivered": 3443,
-    "opened": 1664,
+    "rated": 3426,
+    "delivered": 3444,
+    "opened": 1668,
     "clicked": 78,
     "unsub": 1,
     "bounced": 0,
-    "ghl_sent": 3444
+    "ghl_sent": 3445
    },
    "sms": {
     "sent": 3675,
-    "delivered": 3214,
+    "delivered": 3215,
     "failed": 437,
-    "optouts": 1,
+    "optouts": 2,
     "blocked_tx": 282
    }
   }
@@ -100,7 +100,7 @@
     "whole": 8,
     "rated": 1412,
     "delivered": 1422,
-    "opened": 711,
+    "opened": 715,
     "clicked": 93,
     "unsub": 0,
     "bounced": 0,
