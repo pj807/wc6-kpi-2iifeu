@@ -1,30 +1,30 @@
 {
- "date": "2026-12-05",
- "as_of": "Dec 6, 1:10am ET",
- "yesterday": "2026-12-04",
+ "date": "2026-12-06",
+ "as_of": "Dec 6, 7:02am ET",
+ "yesterday": "2026-12-05",
  "ticket_holders": {
   "total": 334,
   "paid": 263,
   "comps": 3,
   "brothers": 68,
-  "new_yesterday": 1,
+  "new_yesterday": 0,
   "new_paid_yesterday": 0,
-  "new_brothers_yesterday": 1
+  "new_brothers_yesterday": 0
  },
  "summary": {
-  "headline": "1 new ticket yesterday (0 paid + 1 brother; 334 total, 0 days to go)",
+  "headline": "0 new tickets yesterday (334 total, 0 days to go)",
   "win": "170 of 266 paid + comp ticket holders (63.9%) signed up for the Warrior App (free until Dec 4)",
-  "watch": "promote texts not delivered 23.1% to date (35,677 of 154,722 texts not delivered), above 5%. Main cause: 22,828 of 35,677 (64%) blocked by GHL's Texas SMS safeguard."
+  "watch": "promote texts not delivered 23.1% to date (35,677 of 154,723 texts not delivered), above 5%. Main cause: 22,828 of 35,677 (64%) blocked by GHL's Texas SMS safeguard."
  },
  "promote": {
   "yesterday": {
    "email": {
-    "sent": 45,
+    "sent": 48,
     "emails": 14
    },
    "sms": {
-    "sent": 15,
-    "delivered": 9,
+    "sent": 13,
+    "delivered": 7,
     "failed": 6,
     "optouts": 0,
     "blocked_tx": 4
@@ -32,20 +32,20 @@
   },
   "to_date": {
    "email": {
-    "sent": 871507,
+    "sent": 871541,
     "emails": 42,
     "whole": 42,
-    "rated": 871507,
-    "delivered": 861526,
-    "opened": 268166,
-    "clicked": 2422,
-    "unsub": 1176,
+    "rated": 871541,
+    "delivered": 861565,
+    "opened": 268234,
+    "clicked": 2423,
+    "unsub": 1198,
     "bounced": 4712,
-    "ghl_sent": 872595
+    "ghl_sent": 872634
    },
    "sms": {
-    "sent": 154722,
-    "delivered": 118502,
+    "sent": 154723,
+    "delivered": 118503,
     "failed": 35677,
     "optouts": 227,
     "blocked_tx": 22828
@@ -55,13 +55,7 @@
  "post_ticket": {
   "yesterday": {
    "email": {},
-   "sms": {
-    "sent": 253,
-    "delivered": 226,
-    "failed": 26,
-    "optouts": 1,
-    "blocked_tx": 16
-   }
+   "sms": {}
   },
   "to_date": {
    "email": {
@@ -87,10 +81,7 @@
  },
  "byb_invites": {
   "yesterday": {
-   "email": {
-    "sent": 1,
-    "emails": 1
-   },
+   "email": {},
    "sms": {}
   },
   "to_date": {
@@ -142,7 +133,7 @@
  "bring_your_brother": {
   "to_date": 68,
   "app": 20,
-  "yesterday": 1,
+  "yesterday": 0,
   "app_yesterday": 0,
   "first_claim": "2026-11-24",
   "app_free_until": "2026-12-04",
