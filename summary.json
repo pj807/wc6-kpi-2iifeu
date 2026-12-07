@@ -1,20 +1,20 @@
 {
  "date": "2026-12-07",
- "as_of": "Dec 7, 7:21am ET",
+ "as_of": "Dec 7, 1:09pm ET",
  "yesterday": "2026-12-06",
  "ticket_holders": {
-  "total": 334,
+  "total": 335,
   "paid": 263,
   "comps": 3,
-  "brothers": 68,
+  "brothers": 69,
   "new_yesterday": 0,
   "new_paid_yesterday": 0,
   "new_brothers_yesterday": 0
  },
  "summary": {
-  "headline": "0 new tickets yesterday (334 total, 0 days to go)",
+  "headline": "0 new tickets yesterday (335 total, 0 days to go)",
   "win": "170 of 266 paid + comp ticket holders (63.9%) signed up for the Warrior App (free until Dec 4)",
-  "watch": "promote texts not delivered 23.1% to date (35,682 of 154,736 texts not delivered), above 5%. Main cause: 22,832 of 35,682 (64%) blocked by GHL's Texas SMS safeguard."
+  "watch": "promote texts not delivered 23.1% to date (35,683 of 154,740 texts not delivered), above 5%. Main cause: 22,833 of 35,683 (64%) blocked by GHL's Texas SMS safeguard."
  },
  "promote": {
   "yesterday": {
@@ -32,23 +32,23 @@
   },
   "to_date": {
    "email": {
-    "sent": 871772,
+    "sent": 871818,
     "emails": 42,
     "whole": 42,
-    "rated": 871772,
-    "delivered": 861848,
-    "opened": 268598,
-    "clicked": 2429,
-    "unsub": 1265,
+    "rated": 871818,
+    "delivered": 861910,
+    "opened": 268677,
+    "clicked": 2432,
+    "unsub": 1269,
     "bounced": 4714,
-    "ghl_sent": 872917
+    "ghl_sent": 872979
    },
    "sms": {
-    "sent": 154736,
-    "delivered": 118511,
-    "failed": 35682,
+    "sent": 154740,
+    "delivered": 118513,
+    "failed": 35683,
     "optouts": 227,
-    "blocked_tx": 22832
+    "blocked_tx": 22833
    }
   }
  },
@@ -64,15 +64,15 @@
     "whole": 25,
     "rated": 3426,
     "delivered": 3444,
-    "opened": 1670,
+    "opened": 1672,
     "clicked": 79,
     "unsub": 1,
     "bounced": 0,
     "ghl_sent": 3445
    },
    "sms": {
-    "sent": 3675,
-    "delivered": 3216,
+    "sent": 3676,
+    "delivered": 3217,
     "failed": 437,
     "optouts": 2,
     "blocked_tx": 282
@@ -86,16 +86,16 @@
   },
   "to_date": {
    "email": {
-    "sent": 1412,
+    "sent": 1413,
     "emails": 8,
     "whole": 8,
-    "rated": 1412,
-    "delivered": 1422,
+    "rated": 1413,
+    "delivered": 1423,
     "opened": 716,
     "clicked": 93,
     "unsub": 0,
     "bounced": 0,
-    "ghl_sent": 1422
+    "ghl_sent": 1423
    },
    "sms": {
     "sent": 851,
@@ -131,7 +131,7 @@
   }
  },
  "bring_your_brother": {
-  "to_date": 68,
+  "to_date": 69,
   "app": 20,
   "yesterday": 0,
   "app_yesterday": 0,
