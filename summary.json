@@ -1,30 +1,30 @@
 {
- "date": "2026-12-08",
- "as_of": "Dec 9, 1:56am ET",
- "yesterday": "2026-12-07",
+ "date": "2026-12-09",
+ "as_of": "Dec 9, 7:50am ET",
+ "yesterday": "2026-12-08",
  "ticket_holders": {
   "total": 335,
   "paid": 263,
   "comps": 3,
   "brothers": 69,
-  "new_yesterday": 1,
+  "new_yesterday": 0,
   "new_paid_yesterday": 0,
-  "new_brothers_yesterday": 1
+  "new_brothers_yesterday": 0
  },
  "summary": {
-  "headline": "1 new ticket yesterday (0 paid + 1 brother; 335 total, 0 days to go)",
+  "headline": "0 new tickets yesterday (335 total, 0 days to go)",
   "win": "170 of 266 paid + comp ticket holders (63.9%) signed up for the Warrior App (free until Dec 4)",
   "watch": "promote texts not delivered 23.1% to date (35,692 of 154,759 texts not delivered), above 5%. Main cause: 22,840 of 35,692 (64%) blocked by GHL's Texas SMS safeguard."
  },
  "promote": {
   "yesterday": {
    "email": {
-    "sent": 57,
+    "sent": 55,
     "emails": 14
    },
    "sms": {
-    "sent": 13,
-    "delivered": 7,
+    "sent": 11,
+    "delivered": 6,
     "failed": 5,
     "optouts": 0,
     "blocked_tx": 4
@@ -32,16 +32,16 @@
   },
   "to_date": {
    "email": {
-    "sent": 872087,
+    "sent": 872108,
     "emails": 42,
     "whole": 42,
-    "rated": 872087,
-    "delivered": 862250,
-    "opened": 269121,
+    "rated": 872108,
+    "delivered": 862274,
+    "opened": 269159,
     "clicked": 2436,
-    "unsub": 1295,
+    "unsub": 1303,
     "bounced": 4718,
-    "ghl_sent": 873320
+    "ghl_sent": 873344
    },
    "sms": {
     "sent": 154759,
@@ -55,13 +55,7 @@
  "post_ticket": {
   "yesterday": {
    "email": {},
-   "sms": {
-    "sent": 1,
-    "delivered": 1,
-    "failed": 0,
-    "optouts": 0,
-    "blocked_tx": 0
-   }
+   "sms": {}
   },
   "to_date": {
    "email": {
@@ -87,10 +81,7 @@
  },
  "byb_invites": {
   "yesterday": {
-   "email": {
-    "sent": 1,
-    "emails": 1
-   },
+   "email": {},
    "sms": {}
   },
   "to_date": {
@@ -142,7 +133,7 @@
  "bring_your_brother": {
   "to_date": 69,
   "app": 20,
-  "yesterday": 1,
+  "yesterday": 0,
   "app_yesterday": 0,
   "first_claim": "2026-11-24",
   "app_free_until": "2026-12-04",
