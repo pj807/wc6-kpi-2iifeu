@@ -2,8 +2,8 @@ WarriorCon 6 — report for Dec 9 (updated Dec 10, 7:49am ET)
 
 SUMMARY
 • 0 new tickets yesterday (336 total, 0 days to go)
-• Win: 169 of 267 paid + comp ticket holders (63.3%) signed up for the Warrior App (free until Dec 4)
-• Watch: promote texts not delivered 23.1% to date (35,700 of 154,779 texts not delivered), above 5%. Main cause: 22,846 of 35,700 (64%) blocked by GHL's Texas SMS safeguard.
+• Win: 168 of 267 paid + comp ticket holders (62.9%) signed up for the Warrior App (free until Dec 4)
+• Watch: promote texts not delivered 23.1% to date (35,701 of 154,781 texts not delivered), above 5%. Main cause: 22,847 of 35,701 (64%) blocked by GHL's Texas SMS safeguard.
 
 LEFT TO SEND (until Dec 2)
 Promote: 0 emails · 0 texts — next: nothing planned
@@ -22,8 +22,8 @@ To date: 69 claimed · 19 added the Warrior App (28%)
 PROMOTE (non-ticket holders)
 Yesterday — Email: 53 sent
 Yesterday — SMS: 11 sent · 54.5% delivered
-To date — Email: 872,318 sent · 31.2% open · 0.3% click
-To date — SMS: 154,779 sent · 76.6% delivered
+To date — Email: 872,358 sent · 31.3% open · 0.3% click
+To date — SMS: 154,781 sent · 76.6% delivered
 
 POST-TICKET SEDUCTION (ticket holders)
 Yesterday — Email: none sent
@@ -38,7 +38,7 @@ To date — Email: 1,414 sent · 50.4% open
 To date — SMS: 851 sent · 87.1% delivered
 
 UPSELLS
-Warrior App (Power Plan): 169 · 63.3% of paid + comp ticket holders
+Warrior App (Power Plan): 168 · 62.9% of paid + comp ticket holders
   Warrior App checkout page (live since Nov 29): 47 sign-ups (0 yesterday) · 3 without a ticket
 Business Bible: 38 sales · $4,260 · bought by 36 of 263 paid buyers (13.7%)
 (Texts have no open rate.)
