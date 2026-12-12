@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "as_of": "Dec 12, 3:43am ET",
+ "as_of": "Dec 12, 7:20am ET",
  "yesterday": "2026-12-11",
  "ticket_holders": {
   "total": 336,
@@ -32,16 +32,16 @@
   },
   "to_date": {
    "email": {
-    "sent": 872517,
+    "sent": 872534,
     "emails": 42,
     "whole": 42,
-    "rated": 872517,
-    "delivered": 862803,
-    "opened": 269834,
+    "rated": 872534,
+    "delivered": 862824,
+    "opened": 269859,
     "clicked": 2444,
     "unsub": 1370,
     "bounced": 4721,
-    "ghl_sent": 873873
+    "ghl_sent": 873894
    },
    "sms": {
     "sent": 154792,
@@ -64,7 +64,7 @@
     "whole": 25,
     "rated": 3426,
     "delivered": 3444,
-    "opened": 1675,
+    "opened": 1676,
     "clicked": 79,
     "unsub": 1,
     "bounced": 0,
@@ -91,7 +91,7 @@
     "whole": 8,
     "rated": 1414,
     "delivered": 1424,
-    "opened": 718,
+    "opened": 719,
     "clicked": 93,
     "unsub": 0,
     "bounced": 0,
