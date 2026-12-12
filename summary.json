@@ -1,7 +1,7 @@
 {
- "date": "2026-12-10",
- "as_of": "Dec 11, 1:53am ET",
- "yesterday": "2026-12-09",
+ "date": "2026-12-11",
+ "as_of": "Dec 11, 11:17pm ET",
+ "yesterday": "2026-12-10",
  "ticket_holders": {
   "total": 336,
   "paid": 263,
@@ -14,7 +14,7 @@
  "summary": {
   "headline": "0 new tickets yesterday (336 total, 0 days to go)",
   "win": "168 of 267 paid + comp ticket holders (62.9%) signed up for the Warrior App (free until Dec 4)",
-  "watch": "promote texts not delivered 23.1% to date (35,701 of 154,781 texts not delivered), above 5%. Main cause: 22,847 of 35,701 (64%) blocked by GHL's Texas SMS safeguard."
+  "watch": "promote texts not delivered 23.1% to date (35,704 of 154,791 texts not delivered), above 5%. Main cause: 22,849 of 35,704 (64%) blocked by GHL's Texas SMS safeguard."
  },
  "promote": {
   "yesterday": {
@@ -24,31 +24,31 @@
    },
    "sms": {
     "sent": 11,
-    "delivered": 6,
-    "failed": 5,
+    "delivered": 7,
+    "failed": 4,
     "optouts": 0,
-    "blocked_tx": 4
+    "blocked_tx": 3
    }
   },
   "to_date": {
    "email": {
-    "sent": 872358,
+    "sent": 872479,
     "emails": 42,
     "whole": 42,
-    "rated": 872358,
-    "delivered": 862602,
-    "opened": 269571,
-    "clicked": 2441,
-    "unsub": 1353,
-    "bounced": 4720,
-    "ghl_sent": 873672
+    "rated": 872479,
+    "delivered": 862760,
+    "opened": 269770,
+    "clicked": 2444,
+    "unsub": 1365,
+    "bounced": 4721,
+    "ghl_sent": 873830
    },
    "sms": {
-    "sent": 154781,
-    "delivered": 118536,
-    "failed": 35701,
+    "sent": 154791,
+    "delivered": 118543,
+    "failed": 35704,
     "optouts": 227,
-    "blocked_tx": 22847
+    "blocked_tx": 22849
    }
   }
  },
@@ -64,7 +64,7 @@
     "whole": 25,
     "rated": 3426,
     "delivered": 3444,
-    "opened": 1674,
+    "opened": 1675,
     "clicked": 79,
     "unsub": 1,
     "bounced": 0,
@@ -81,10 +81,7 @@
  },
  "byb_invites": {
   "yesterday": {
-   "email": {
-    "sent": 1,
-    "emails": 1
-   },
+   "email": {},
    "sms": {}
   },
   "to_date": {
@@ -126,11 +123,11 @@
    }
   },
   "business_bible": {
-   "count": 38,
-   "people": 36,
+   "count": 40,
+   "people": 38,
    "bump": 35,
-   "standalone": 3,
-   "revenue": 4260.0
+   "standalone": 5,
+   "revenue": 4650.0
   }
  },
  "bring_your_brother": {

@@ -1,9 +1,9 @@
-WarriorCon 6 — report for Dec 9 (updated Dec 10, 7:49am ET)
+WarriorCon 6 — report for Dec 10 (updated Dec 11, 11:17pm ET)
 
 SUMMARY
 • 0 new tickets yesterday (336 total, 0 days to go)
 • Win: 168 of 267 paid + comp ticket holders (62.9%) signed up for the Warrior App (free until Dec 4)
-• Watch: promote texts not delivered 23.1% to date (35,701 of 154,781 texts not delivered), above 5%. Main cause: 22,847 of 35,701 (64%) blocked by GHL's Texas SMS safeguard.
+• Watch: promote texts not delivered 23.1% to date (35,704 of 154,791 texts not delivered), above 5%. Main cause: 22,849 of 35,704 (64%) blocked by GHL's Texas SMS safeguard.
 
 LEFT TO SEND (until Dec 2)
 Promote: 0 emails · 0 texts — next: nothing planned
@@ -12,7 +12,7 @@ Bring Your Brother: 0 emails · 0 texts — next: nothing planned
 
 TICKET HOLDERS: 336 (263 paid + 4 comps + 69 brothers) · 0 new yesterday
 Refunds: 2 ($503) to date · 0 yesterday
-$56,597 total sales ($52,337 tickets + $4,260 Business Bible)
+$56,987 total sales ($52,337 tickets + $4,650 Business Bible)
 198 of 263 tickets were bought within 48 hrs of an email/text
 
 BRING YOUR BROTHER (free friend tickets)
@@ -21,9 +21,9 @@ To date: 69 claimed · 19 added the Warrior App (28%)
 
 PROMOTE (non-ticket holders)
 Yesterday — Email: 53 sent
-Yesterday — SMS: 11 sent · 54.5% delivered
-To date — Email: 872,358 sent · 31.3% open · 0.3% click
-To date — SMS: 154,781 sent · 76.6% delivered
+Yesterday — SMS: 11 sent · 63.6% delivered
+To date — Email: 872,479 sent · 31.3% open · 0.3% click
+To date — SMS: 154,791 sent · 76.6% delivered
 
 POST-TICKET SEDUCTION (ticket holders)
 Yesterday — Email: none sent
@@ -32,7 +32,7 @@ To date — Email: 3,426 sent · 48.6% open
 To date — SMS: 3,676 sent · 87.5% delivered
 
 BRING YOUR BROTHER INVITES (ticket holders)
-Yesterday — Email: 1 sent
+Yesterday — Email: none sent
 Yesterday — SMS: none sent
 To date — Email: 1,414 sent · 50.4% open
 To date — SMS: 851 sent · 87.1% delivered
@@ -40,5 +40,5 @@ To date — SMS: 851 sent · 87.1% delivered
 UPSELLS
 Warrior App (Power Plan): 168 · 62.9% of paid + comp ticket holders
   Warrior App checkout page (live since Nov 29): 47 sign-ups (0 yesterday) · 3 without a ticket
-Business Bible: 38 sales · $4,260 · bought by 36 of 263 paid buyers (13.7%)
+Business Bible: 40 sales · $4,650 · bought by 38 of 263 paid buyers (14.4%)
 (Texts have no open rate.)
