@@ -1,29 +1,29 @@
 WarriorCon 6 — report for Dec 11 (updated Dec 12, 3:43am ET)
 
 SUMMARY
-• 0 new tickets yesterday (336 total, 0 days to go)
+• 0 new tickets yesterday (337 total, 0 days to go)
 • Win: 168 of 267 paid + comp ticket holders (62.9%) signed up for the Warrior App (free until Dec 4)
-• Watch: promote texts not delivered 23.1% to date (35,708 of 154,802 texts not delivered), above 5%. Main cause: 22,852 of 35,708 (64%) blocked by GHL's Texas SMS safeguard.
+• Watch: promote texts not delivered 23.1% to date (35,709 of 154,803 texts not delivered), above 5%. Main cause: 22,853 of 35,709 (64%) blocked by GHL's Texas SMS safeguard.
 
 LEFT TO SEND (until Dec 2)
 Promote: 0 emails · 0 texts — next: nothing planned
 Ticket holders: 1 email · 1 text — next: nothing planned
 Bring Your Brother: 0 emails · 0 texts — next: nothing planned
 
-TICKET HOLDERS: 336 (263 paid + 4 comps + 69 brothers) · 0 new yesterday
+TICKET HOLDERS: 337 (263 paid + 4 comps + 70 brothers) · 0 new yesterday
 Refunds: 2 ($503) to date · 0 yesterday
 $56,987 total sales ($52,337 tickets + $4,650 Business Bible)
 198 of 263 tickets were bought within 48 hrs of an email/text
 
 BRING YOUR BROTHER (free friend tickets)
 Yesterday: none
-To date: 69 claimed · 19 added the Warrior App (28%)
+To date: 70 claimed · 19 added the Warrior App (27%)
 
 PROMOTE (non-ticket holders)
 Yesterday — Email: 60 sent
 Yesterday — SMS: 11 sent · 63.6% delivered
-To date — Email: 872,618 sent · 31.3% open · 0.3% click
-To date — SMS: 154,802 sent · 76.6% delivered
+To date — Email: 872,631 sent · 31.3% open · 0.3% click
+To date — SMS: 154,803 sent · 76.6% delivered
 
 POST-TICKET SEDUCTION (ticket holders)
 Yesterday — Email: none sent
@@ -34,7 +34,7 @@ To date — SMS: 3,676 sent · 87.5% delivered
 BRING YOUR BROTHER INVITES (ticket holders)
 Yesterday — Email: none sent
 Yesterday — SMS: none sent
-To date — Email: 1,414 sent · 50.6% open
+To date — Email: 1,415 sent · 50.6% open
 To date — SMS: 851 sent · 87.1% delivered
 
 UPSELLS
