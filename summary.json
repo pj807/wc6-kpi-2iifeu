@@ -1,25 +1,25 @@
 {
- "date": "2026-12-12",
- "as_of": "Dec 13, 1:51am ET",
- "yesterday": "2026-12-11",
+ "date": "2026-12-13",
+ "as_of": "Dec 13, 5:00am ET",
+ "yesterday": "2026-12-12",
  "ticket_holders": {
   "total": 337,
   "paid": 263,
   "comps": 4,
   "brothers": 70,
-  "new_yesterday": 0,
+  "new_yesterday": 1,
   "new_paid_yesterday": 0,
-  "new_brothers_yesterday": 0
+  "new_brothers_yesterday": 1
  },
  "summary": {
-  "headline": "0 new tickets yesterday (337 total, 0 days to go)",
+  "headline": "1 new ticket yesterday (0 paid + 1 brother; 337 total, 0 days to go)",
   "win": "168 of 267 paid + comp ticket holders (62.9%) signed up for the Warrior App (free until Dec 4)",
-  "watch": "promote texts not delivered 23.1% to date (35,709 of 154,803 texts not delivered), above 5%. Main cause: 22,853 of 35,709 (64%) blocked by GHL's Texas SMS safeguard."
+  "watch": "promote texts not delivered 23.1% to date (35,709 of 154,804 texts not delivered), above 5%. Main cause: 22,853 of 35,709 (64%) blocked by GHL's Texas SMS safeguard."
  },
  "promote": {
   "yesterday": {
    "email": {
-    "sent": 60,
+    "sent": 64,
     "emails": 14
    },
    "sms": {
@@ -32,20 +32,20 @@
   },
   "to_date": {
    "email": {
-    "sent": 872631,
+    "sent": 872646,
     "emails": 42,
     "whole": 42,
-    "rated": 872631,
-    "delivered": 862960,
-    "opened": 269978,
+    "rated": 872646,
+    "delivered": 862977,
+    "opened": 270001,
     "clicked": 2448,
-    "unsub": 1372,
+    "unsub": 1374,
     "bounced": 4722,
-    "ghl_sent": 874028
+    "ghl_sent": 874045
    },
    "sms": {
-    "sent": 154803,
-    "delivered": 118550,
+    "sent": 154804,
+    "delivered": 118551,
     "failed": 35709,
     "optouts": 227,
     "blocked_tx": 22853
@@ -81,7 +81,10 @@
  },
  "byb_invites": {
   "yesterday": {
-   "email": {},
+   "email": {
+    "sent": 1,
+    "emails": 1
+   },
    "sms": {}
   },
   "to_date": {
@@ -133,7 +136,7 @@
  "bring_your_brother": {
   "to_date": 70,
   "app": 19,
-  "yesterday": 0,
+  "yesterday": 1,
   "app_yesterday": 0,
   "first_claim": "2026-11-24",
   "app_free_until": "2026-12-04",
