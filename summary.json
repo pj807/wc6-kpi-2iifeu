@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "as_of": "Dec 13, 9:31pm ET",
+ "as_of": "Dec 14, 2:02am ET",
  "yesterday": "2026-12-12",
  "ticket_holders": {
   "total": 337,
@@ -14,7 +14,7 @@
  "summary": {
   "headline": "1 new ticket yesterday (0 paid + 1 brother; 337 total, 0 days to go)",
   "win": "168 of 267 paid + comp ticket holders (62.9%) signed up for the Warrior App (free until Dec 4)",
-  "watch": "promote texts not delivered 23.1% to date (35,712 of 154,815 texts not delivered), above 5%. Main cause: 22,855 of 35,712 (64%) blocked by GHL's Texas SMS safeguard."
+  "watch": "promote texts not delivered 23.1% to date (35,714 of 154,817 texts not delivered), above 5%. Main cause: 22,857 of 35,714 (64%) blocked by GHL's Texas SMS safeguard."
  },
  "promote": {
   "yesterday": {
@@ -32,23 +32,23 @@
   },
   "to_date": {
    "email": {
-    "sent": 872742,
+    "sent": 872759,
     "emails": 42,
     "whole": 42,
-    "rated": 872742,
-    "delivered": 863102,
-    "opened": 270105,
+    "rated": 872759,
+    "delivered": 863129,
+    "opened": 270138,
     "clicked": 2448,
-    "unsub": 1374,
+    "unsub": 1384,
     "bounced": 4723,
-    "ghl_sent": 874171
+    "ghl_sent": 874198
    },
    "sms": {
-    "sent": 154815,
+    "sent": 154817,
     "delivered": 118559,
-    "failed": 35712,
+    "failed": 35714,
     "optouts": 227,
-    "blocked_tx": 22855
+    "blocked_tx": 22857
    }
   }
  },
