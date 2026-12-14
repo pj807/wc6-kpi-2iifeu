@@ -1,10 +1,10 @@
 {
  "date": "2026-12-14",
- "as_of": "Dec 14, 5:48am ET",
+ "as_of": "Dec 14, 5:46pm ET",
  "yesterday": "2026-12-13",
  "ticket_holders": {
-  "total": 337,
-  "paid": 263,
+  "total": 338,
+  "paid": 264,
   "comps": 4,
   "brothers": 70,
   "new_yesterday": 0,
@@ -12,9 +12,9 @@
   "new_brothers_yesterday": 0
  },
  "summary": {
-  "headline": "0 new tickets yesterday (337 total, 0 days to go)",
-  "win": "168 of 267 paid + comp ticket holders (62.9%) signed up for the Warrior App (free until Dec 4)",
-  "watch": "promote texts not delivered 23.1% to date (35,714 of 154,818 texts not delivered), above 5%. Main cause: 22,857 of 35,714 (64%) blocked by GHL's Texas SMS safeguard."
+  "headline": "0 new tickets yesterday (338 total, 0 days to go)",
+  "win": "168 of 268 paid + comp ticket holders (62.7%) signed up for the Warrior App (free until Dec 4)",
+  "watch": "promote texts not delivered 23.1% to date (35,717 of 154,829 texts not delivered), above 5%. Main cause: 22,859 of 35,717 (64%) blocked by GHL's Texas SMS safeguard."
  },
  "promote": {
   "yesterday": {
@@ -32,23 +32,23 @@
   },
   "to_date": {
    "email": {
-    "sent": 872766,
+    "sent": 872872,
     "emails": 42,
     "whole": 42,
-    "rated": 872766,
-    "delivered": 863136,
-    "opened": 270154,
+    "rated": 872872,
+    "delivered": 863267,
+    "opened": 270277,
     "clicked": 2448,
     "unsub": 1384,
     "bounced": 4723,
-    "ghl_sent": 874205
+    "ghl_sent": 874335
    },
    "sms": {
-    "sent": 154818,
-    "delivered": 118560,
-    "failed": 35714,
+    "sent": 154829,
+    "delivered": 118568,
+    "failed": 35717,
     "optouts": 227,
-    "blocked_tx": 22857
+    "blocked_tx": 22859
    }
   }
  },
@@ -86,16 +86,16 @@
   },
   "to_date": {
    "email": {
-    "sent": 1415,
+    "sent": 1416,
     "emails": 8,
     "whole": 8,
-    "rated": 1415,
-    "delivered": 1425,
-    "opened": 722,
-    "clicked": 93,
+    "rated": 1416,
+    "delivered": 1426,
+    "opened": 723,
+    "clicked": 94,
     "unsub": 0,
     "bounced": 0,
-    "ghl_sent": 1425
+    "ghl_sent": 1426
    },
    "sms": {
     "sent": 851,
@@ -109,7 +109,7 @@
  "upsells": {
   "power_plan": {
    "count": 168,
-   "base": 267,
+   "base": 268,
    "price_per_month": 95,
    "billing_start": "2026-12-04",
    "checkout_page": {
