@@ -1,16 +1,16 @@
-WarriorCon 6 — report for Dec 13 (updated Dec 14, 5:48am ET)
+WarriorCon 6 — report for Dec 14 (updated Dec 15, 3:43am ET)
 
 SUMMARY
-• 0 new tickets yesterday (338 total, 0 days to go)
+• 1 new ticket yesterday (338 total, 0 days to go)
 • Win: 168 of 268 paid + comp ticket holders (62.7%) signed up for the Warrior App (free until Dec 4)
-• Watch: promote texts not delivered 23.1% to date (35,717 of 154,829 texts not delivered), above 5%. Main cause: 22,859 of 35,717 (64%) blocked by GHL's Texas SMS safeguard.
+• Watch: promote texts not delivered 23.1% to date (35,718 of 154,832 texts not delivered), above 5%. Main cause: 22,860 of 35,718 (64%) blocked by GHL's Texas SMS safeguard.
 
 LEFT TO SEND (until Dec 2)
 Promote: 0 emails · 0 texts — next: nothing planned
 Ticket holders: 1 email · 1 text — next: nothing planned
 Bring Your Brother: 0 emails · 0 texts — next: nothing planned
 
-TICKET HOLDERS: 338 (264 paid + 4 comps + 70 brothers) · 0 new yesterday
+TICKET HOLDERS: 338 (264 paid + 4 comps + 70 brothers) · 1 new yesterday
 Refunds: 2 ($503) to date · 0 yesterday
 $57,186 total sales ($52,536 tickets + $4,650 Business Bible)
 198 of 264 tickets were bought within 48 hrs of an email/text
@@ -20,10 +20,10 @@ Yesterday: none
 To date: 70 claimed · 19 added the Warrior App (27%)
 
 PROMOTE (non-ticket holders)
-Yesterday — Email: 70 sent
-Yesterday — SMS: 14 sent · 64.3% delivered
-To date — Email: 872,872 sent · 31.3% open · 0.3% click
-To date — SMS: 154,829 sent · 76.6% delivered
+Yesterday — Email: 69 sent
+Yesterday — SMS: 14 sent · 71.4% delivered
+To date — Email: 872,906 sent · 31.3% open · 0.3% click
+To date — SMS: 154,832 sent · 76.6% delivered
 
 POST-TICKET SEDUCTION (ticket holders)
 Yesterday — Email: none sent
@@ -32,7 +32,7 @@ To date — Email: 3,426 sent · 48.8% open
 To date — SMS: 3,676 sent · 87.5% delivered
 
 BRING YOUR BROTHER INVITES (ticket holders)
-Yesterday — Email: none sent
+Yesterday — Email: 1 sent
 Yesterday — SMS: none sent
 To date — Email: 1,416 sent · 50.7% open
 To date — SMS: 851 sent · 87.1% delivered
