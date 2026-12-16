@@ -1,20 +1,20 @@
 {
- "date": "2026-12-15",
- "as_of": "Dec 16, 12:03am ET",
- "yesterday": "2026-12-14",
+ "date": "2026-12-16",
+ "as_of": "Dec 16, 3:00am ET",
+ "yesterday": "2026-12-15",
  "ticket_holders": {
   "total": 338,
   "paid": 264,
   "comps": 4,
   "brothers": 70,
-  "new_yesterday": 1,
-  "new_paid_yesterday": 1,
+  "new_yesterday": 0,
+  "new_paid_yesterday": 0,
   "new_brothers_yesterday": 0
  },
  "summary": {
-  "headline": "1 new ticket yesterday (338 total, 0 days to go)",
+  "headline": "0 new tickets yesterday (338 total, 0 days to go)",
   "win": "168 of 268 paid + comp ticket holders (62.7%) signed up for the Warrior App (free until Dec 4)",
-  "watch": "promote texts not delivered 23.1% to date (35,720 of 154,845 texts not delivered), above 5%. Main cause: 22,861 of 35,720 (64%) blocked by GHL's Texas SMS safeguard."
+  "watch": "promote texts not delivered 23.1% to date (35,721 of 154,846 texts not delivered), above 5%. Main cause: 22,862 of 35,721 (64%) blocked by GHL's Texas SMS safeguard."
  },
  "promote": {
   "yesterday": {
@@ -23,32 +23,32 @@
     "emails": 15
    },
    "sms": {
-    "sent": 14,
-    "delivered": 10,
-    "failed": 4,
+    "sent": 15,
+    "delivered": 12,
+    "failed": 3,
     "optouts": 0,
-    "blocked_tx": 3
+    "blocked_tx": 2
    }
   },
   "to_date": {
    "email": {
-    "sent": 873034,
+    "sent": 873042,
     "emails": 42,
     "whole": 42,
-    "rated": 873034,
-    "delivered": 863449,
-    "opened": 270475,
+    "rated": 873042,
+    "delivered": 863458,
+    "opened": 270489,
     "clicked": 2449,
     "unsub": 1407,
     "bounced": 4725,
-    "ghl_sent": 874519
+    "ghl_sent": 874528
    },
    "sms": {
-    "sent": 154845,
+    "sent": 154846,
     "delivered": 118581,
-    "failed": 35720,
+    "failed": 35721,
     "optouts": 227,
-    "blocked_tx": 22861
+    "blocked_tx": 22862
    }
   }
  },
@@ -81,10 +81,7 @@
  },
  "byb_invites": {
   "yesterday": {
-   "email": {
-    "sent": 1,
-    "emails": 1
-   },
+   "email": {},
    "sms": {}
   },
   "to_date": {
