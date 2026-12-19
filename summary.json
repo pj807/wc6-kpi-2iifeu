@@ -1,10 +1,10 @@
 {
  "date": "2026-12-19",
- "as_of": "Dec 19, 5:48am ET",
+ "as_of": "Dec 19, 10:55am ET",
  "yesterday": "2026-12-18",
  "ticket_holders": {
-  "total": 338,
-  "paid": 264,
+  "total": 339,
+  "paid": 265,
   "comps": 4,
   "brothers": 70,
   "new_yesterday": 0,
@@ -12,9 +12,9 @@
   "new_brothers_yesterday": 0
  },
  "summary": {
-  "headline": "0 new tickets yesterday (338 total, 0 days to go)",
-  "win": "168 of 268 paid + comp ticket holders (62.7%) signed up for the Warrior App (free until Dec 4)",
-  "watch": "promote texts not delivered 23.1% to date (35,730 of 154,895 texts not delivered), above 5%. Main cause: 22,868 of 35,730 (64%) blocked by GHL's Texas SMS safeguard."
+  "headline": "0 new tickets yesterday (339 total, 0 days to go)",
+  "win": "168 of 269 paid + comp ticket holders (62.5%) signed up for the Warrior App (free until Dec 4)",
+  "watch": "promote texts not delivered 23.1% to date (35,730 of 154,898 texts not delivered), above 5%. Main cause: 22,868 of 35,730 (64%) blocked by GHL's Texas SMS safeguard."
  },
  "promote": {
   "yesterday": {
@@ -32,20 +32,20 @@
   },
   "to_date": {
    "email": {
-    "sent": 873427,
+    "sent": 873445,
     "emails": 42,
     "whole": 42,
-    "rated": 873427,
-    "delivered": 863855,
-    "opened": 270908,
-    "clicked": 2451,
+    "rated": 873445,
+    "delivered": 863876,
+    "opened": 270924,
+    "clicked": 2452,
     "unsub": 1440,
     "bounced": 4729,
-    "ghl_sent": 874927
+    "ghl_sent": 874948
    },
    "sms": {
-    "sent": 154895,
-    "delivered": 118621,
+    "sent": 154898,
+    "delivered": 118624,
     "failed": 35730,
     "optouts": 227,
     "blocked_tx": 22868
@@ -86,16 +86,16 @@
   },
   "to_date": {
    "email": {
-    "sent": 1416,
+    "sent": 1417,
     "emails": 8,
     "whole": 8,
-    "rated": 1416,
-    "delivered": 1426,
-    "opened": 725,
+    "rated": 1417,
+    "delivered": 1427,
+    "opened": 726,
     "clicked": 94,
     "unsub": 0,
     "bounced": 0,
-    "ghl_sent": 1426
+    "ghl_sent": 1427
    },
    "sms": {
     "sent": 851,
@@ -109,7 +109,7 @@
  "upsells": {
   "power_plan": {
    "count": 168,
-   "base": 268,
+   "base": 269,
    "price_per_month": 95,
    "billing_start": "2026-12-04",
    "checkout_page": {
@@ -123,11 +123,11 @@
    }
   },
   "business_bible": {
-   "count": 40,
-   "people": 38,
+   "count": 41,
+   "people": 39,
    "bump": 35,
-   "standalone": 5,
-   "revenue": 4650.0
+   "standalone": 6,
+   "revenue": 4845.0
   }
  },
  "bring_your_brother": {
