@@ -3,7 +3,7 @@ WarriorCon 6 — report for Dec 18 (updated Dec 19, 5:48am ET)
 SUMMARY
 • 0 new tickets yesterday (339 total, 0 days to go)
 • Win: 168 of 269 paid + comp ticket holders (62.5%) signed up for the Warrior App (free until Dec 4)
-• Watch: promote texts not delivered 23.1% to date (35,730 of 154,898 texts not delivered), above 5%. Main cause: 22,868 of 35,730 (64%) blocked by GHL's Texas SMS safeguard.
+• Watch: promote texts not delivered 23.1% to date (35,730 of 154,902 texts not delivered), above 5%. Main cause: 22,868 of 35,730 (64%) blocked by GHL's Texas SMS safeguard.
 
 LEFT TO SEND (until Dec 2)
 Promote: 0 emails · 0 texts — next: nothing planned
@@ -22,8 +22,8 @@ To date: 70 claimed · 19 added the Warrior App (27%)
 PROMOTE (non-ticket holders)
 Yesterday — Email: 64 sent
 Yesterday — SMS: 16 sent · 81.2% delivered
-To date — Email: 873,445 sent · 31.4% open · 0.3% click
-To date — SMS: 154,898 sent · 76.6% delivered
+To date — Email: 873,914 sent · 31.4% open · 0.3% click
+To date — SMS: 154,902 sent · 76.6% delivered
 
 POST-TICKET SEDUCTION (ticket holders)
 Yesterday — Email: none sent
