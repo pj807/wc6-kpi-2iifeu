@@ -1,54 +1,54 @@
 {
- "date": "2026-12-20",
- "as_of": "Dec 20, 9:13pm ET",
- "yesterday": "2026-12-19",
+ "date": "2026-12-21",
+ "as_of": "Dec 21, 8:03am ET",
+ "yesterday": "2026-12-20",
  "ticket_holders": {
   "total": 339,
   "paid": 265,
   "comps": 4,
   "brothers": 70,
-  "new_yesterday": 1,
-  "new_paid_yesterday": 1,
+  "new_yesterday": 0,
+  "new_paid_yesterday": 0,
   "new_brothers_yesterday": 0
  },
  "summary": {
-  "headline": "1 new ticket yesterday (339 total, 0 days to go)",
+  "headline": "0 new tickets yesterday (339 total, 0 days to go)",
   "win": "168 of 269 paid + comp ticket holders (62.5%) signed up for the Warrior App (free until Dec 4)",
-  "watch": "promote texts not delivered 23.1% to date (35,736 of 154,924 texts not delivered), above 5%. Main cause: 22,871 of 35,736 (64%) blocked by GHL's Texas SMS safeguard."
+  "watch": "promote texts not delivered 23.1% to date (35,738 of 154,929 texts not delivered), above 5%. Main cause: 22,872 of 35,738 (64%) blocked by GHL's Texas SMS safeguard."
  },
  "promote": {
   "yesterday": {
    "email": {
-    "sent": 1333,
+    "sent": 2150,
     "emails": 15
    },
    "sms": {
     "sent": 16,
-    "delivered": 13,
-    "failed": 3,
+    "delivered": 12,
+    "failed": 4,
     "optouts": 0,
     "blocked_tx": 2
    }
   },
   "to_date": {
    "email": {
-    "sent": 876633,
+    "sent": 877128,
     "emails": 42,
     "whole": 42,
-    "rated": 876633,
-    "delivered": 867056,
-    "opened": 272050,
-    "clicked": 2483,
-    "unsub": 1456,
-    "bounced": 4744,
-    "ghl_sent": 878139
+    "rated": 877128,
+    "delivered": 867550,
+    "opened": 272284,
+    "clicked": 2484,
+    "unsub": 1471,
+    "bounced": 4748,
+    "ghl_sent": 878637
    },
    "sms": {
-    "sent": 154924,
-    "delivered": 118644,
-    "failed": 35736,
+    "sent": 154929,
+    "delivered": 118647,
+    "failed": 35738,
     "optouts": 227,
-    "blocked_tx": 22871
+    "blocked_tx": 22872
    }
   }
  },
@@ -81,10 +81,7 @@
  },
  "byb_invites": {
   "yesterday": {
-   "email": {
-    "sent": 1,
-    "emails": 1
-   },
+   "email": {},
    "sms": {}
   },
   "to_date": {
