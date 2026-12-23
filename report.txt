@@ -1,4 +1,4 @@
-WarriorCon 6 — report for Dec 21 (updated Dec 22, 7:44am ET)
+WarriorCon 6 — report for Dec 22 (updated Dec 23, 7:22am ET)
 
 SUMMARY
 • 0 new tickets yesterday (339 total, 0 days to go)
@@ -20,8 +20,8 @@ Yesterday: none
 To date: 70 claimed · 19 added the Warrior App (27%)
 
 PROMOTE (non-ticket holders)
-Yesterday — Email: 5,827 sent
-Yesterday — SMS: 219 sent · 77.2% delivered
+Yesterday — Email: 993 sent
+Yesterday — SMS: 7 sent · 85.7% delivered
 To date — Email: 883,834 sent · 31.3% open · 0.3% click
 To date — SMS: 155,152 sent · 76.6% delivered
 

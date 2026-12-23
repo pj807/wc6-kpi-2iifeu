@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "email_watermark": "2026-12-22T14:09:43.672Z",
+ "email_watermark": "2026-12-23T11:01:18.464Z",
  "update_times_et": [
   "01:00",
   "07:00",
@@ -8,11 +8,11 @@
   "19:00"
  ],
  "today_so_far": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "tickets": 0,
   "brothers": 0,
-  "emails": 993,
-  "texts": 7
+  "emails": 1,
+  "texts": 0
  },
  "ghl_links": {
   "promote": {
@@ -88,15 +88,15 @@
  "yesterday_totals": {
   "promote": {
    "email": {
-    "sent": 5827,
-    "emails": 15
+    "sent": 993,
+    "emails": 9
    },
    "sms": {
-    "sent": 219,
-    "delivered": 169,
-    "failed": 48,
+    "sent": 7,
+    "delivered": 6,
+    "failed": 1,
     "optouts": 0,
-    "blocked_tx": 38
+    "blocked_tx": 0
    }
   },
   "post_ticket": {
@@ -108,10 +108,10 @@
    "sms": {}
   }
  },
- "generated_at": "2026-12-23T03:21+00:00",
- "as_of": "Dec 22, 10:21pm ET",
- "today": "2026-12-22",
- "yesterday": "2026-12-21",
+ "generated_at": "2026-12-23T12:22+00:00",
+ "as_of": "Dec 23, 7:22am ET",
+ "today": "2026-12-23",
+ "yesterday": "2026-12-22",
  "campaign_start": "2026-10-12",
  "event_start": "2026-12-02",
  "days_to_go": 0,
@@ -191,7 +191,7 @@
     "whole": 42,
     "rated": 883834,
     "delivered": 874245,
-    "opened": 273416,
+    "opened": 273444,
     "clicked": 2526,
     "unsub": 1522,
     "bounced": 4763,
@@ -252,7 +252,7 @@
   "headline": {
    "big": "0 new tickets yesterday",
    "sub": "339 ticket holders · $57,580 total sales ($52,735 tickets + $4,845 Business Bible) · 0 days to go",
-   "cmp": "vs 7-day average of 0.3/day: below",
+   "cmp": "vs 7-day average of 0.1/day: below",
    "line": "0 new tickets yesterday (339 total, 0 days to go)"
   },
   "win": {
@@ -262,12 +262,12 @@
   },
   "watch": {
    "big": "Promote texts not delivered: 23.1%",
-   "sub": "Above the 5% limit: 35,786 of 155,152 texts not delivered to date. Yesterday: 21.9%. Main cause: 22,910 of 35,786 (64%) blocked by GHL's Texas SMS safeguard.",
+   "sub": "Above the 5% limit: 35,786 of 155,152 texts not delivered to date. Yesterday: 14.3%. Main cause: 22,910 of 35,786 (64%) blocked by GHL's Texas SMS safeguard.",
    "line": "promote texts not delivered 23.1% to date (35,786 of 155,152 texts not delivered), above 5%. Main cause: 22,910 of 35,786 (64%) blocked by GHL's Texas SMS safeguard."
   }
  },
- "report": "WarriorCon 6 — report for Dec 21 (updated Dec 22, 7:44am ET)\n\nSUMMARY\n• 0 new tickets yesterday (339 total, 0 days to go)\n• Win: 168 of 269 paid + comp ticket holders (62.5%) signed up for the Warrior App (free until Dec 4)\n• Watch: promote texts not delivered 23.1% to date (35,786 of 155,152 texts not delivered), above 5%. Main cause: 22,910 of 35,786 (64%) blocked by GHL's Texas SMS safeguard.\n\nLEFT TO SEND (until Dec 2)\nPromote: 0 emails · 0 texts — next: nothing planned\nTicket holders: 1 email · 1 text — next: nothing planned\nBring Your Brother: 0 emails · 0 texts — next: nothing planned\n\nTICKET HOLDERS: 339 (265 paid + 4 comps + 70 brothers) · 0 new yesterday\nRefunds: 2 ($503) to date · 0 yesterday\n$57,580 total sales ($52,735 tickets + $4,845 Business Bible)\n198 of 265 tickets were bought within 48 hrs of an email/text\n\nBRING YOUR BROTHER (free friend tickets)\nYesterday: none\nTo date: 70 claimed · 19 added the Warrior App (27%)\n\nPROMOTE (non-ticket holders)\nYesterday — Email: 5,827 sent\nYesterday — SMS: 219 sent · 77.2% delivered\nTo date — Email: 883,834 sent · 31.3% open · 0.3% click\nTo date — SMS: 155,152 sent · 76.6% delivered\n\nPOST-TICKET SEDUCTION (ticket holders)\nYesterday — Email: none sent\nYesterday — SMS: none sent\nTo date — Email: 3,427 sent · 48.8% open\nTo date — SMS: 3,676 sent · 87.5% delivered\n\nBRING YOUR BROTHER INVITES (ticket holders)\nYesterday — Email: none sent\nYesterday — SMS: none sent\nTo date — Email: 1,417 sent · 51.0% open\nTo date — SMS: 851 sent · 87.1% delivered\n\nUPSELLS\nWarrior App (Power Plan): 168 · 62.5% of paid + comp ticket holders\n  Warrior App checkout page (live since Nov 29): 47 sign-ups (0 yesterday) · 3 without a ticket\nBusiness Bible: 41 sales · $4,845 · bought by 39 of 265 paid buyers (14.7%)\n(Texts have no open rate.)",
- "report_as_of": "Dec 22, 10:21pm ET",
+ "report": "WarriorCon 6 — report for Dec 22 (updated Dec 23, 7:22am ET)\n\nSUMMARY\n• 0 new tickets yesterday (339 total, 0 days to go)\n• Win: 168 of 269 paid + comp ticket holders (62.5%) signed up for the Warrior App (free until Dec 4)\n• Watch: promote texts not delivered 23.1% to date (35,786 of 155,152 texts not delivered), above 5%. Main cause: 22,910 of 35,786 (64%) blocked by GHL's Texas SMS safeguard.\n\nLEFT TO SEND (until Dec 2)\nPromote: 0 emails · 0 texts — next: nothing planned\nTicket holders: 1 email · 1 text — next: nothing planned\nBring Your Brother: 0 emails · 0 texts — next: nothing planned\n\nTICKET HOLDERS: 339 (265 paid + 4 comps + 70 brothers) · 0 new yesterday\nRefunds: 2 ($503) to date · 0 yesterday\n$57,580 total sales ($52,735 tickets + $4,845 Business Bible)\n198 of 265 tickets were bought within 48 hrs of an email/text\n\nBRING YOUR BROTHER (free friend tickets)\nYesterday: none\nTo date: 70 claimed · 19 added the Warrior App (27%)\n\nPROMOTE (non-ticket holders)\nYesterday — Email: 993 sent\nYesterday — SMS: 7 sent · 85.7% delivered\nTo date — Email: 883,834 sent · 31.3% open · 0.3% click\nTo date — SMS: 155,152 sent · 76.6% delivered\n\nPOST-TICKET SEDUCTION (ticket holders)\nYesterday — Email: none sent\nYesterday — SMS: none sent\nTo date — Email: 3,427 sent · 48.8% open\nTo date — SMS: 3,676 sent · 87.5% delivered\n\nBRING YOUR BROTHER INVITES (ticket holders)\nYesterday — Email: none sent\nYesterday — SMS: none sent\nTo date — Email: 1,417 sent · 51.0% open\nTo date — SMS: 851 sent · 87.1% delivered\n\nUPSELLS\nWarrior App (Power Plan): 168 · 62.5% of paid + comp ticket holders\n  Warrior App checkout page (live since Nov 29): 47 sign-ups (0 yesterday) · 3 without a ticket\nBusiness Bible: 41 sales · $4,845 · bought by 39 of 265 paid buyers (14.7%)\n(Texts have no open rate.)",
+ "report_as_of": "Dec 23, 7:22am ET",
  "left": {
   "until": "2026-12-02",
   "plan_read_at": "2026-11-30",
@@ -428,7 +428,10 @@
   "notes": [
    "1.03 Emails Email - Dec 1 Ticket Holder was due Tue Dec 1, 11:30am ET but no sends showed up",
    "1.04 Texts SMS 22 - Dec 1 (wc-day51) was due Tue Dec 1, 12:30pm ET but no sends showed up",
-   "an email \"I'm doing this for my family.\" was sent 48,470 times but isn't in the plan"
+   "an email \"I'm doing this for my family.\" was sent 48,470 times but isn't in the plan",
+   "an email \"The most expensive thing you can't see.\" was sent 10,483 times but isn't in the plan",
+   "an email \"What did your Mirror expose?\" was sent 308 times but isn't in the plan",
+   "an email \"What your wife can see that you can't.\" was sent 91 times but isn't in the plan"
   ]
  },
  "plan_check": {
@@ -666,21 +669,21 @@
   ]
  },
  "frozen": {
-  "yesterday": "2026-12-21",
-  "as_of": "Dec 22, 7:44am ET",
-  "at": "2026-12-22T12:44:35Z",
+  "yesterday": "2026-12-22",
+  "as_of": "Dec 23, 7:22am ET",
+  "at": "2026-12-23T12:22:59Z",
   "Y": {
    "promote": {
     "email": {
-     "sent": 5827,
-     "emails": 15
+     "sent": 993,
+     "emails": 9
     },
     "sms": {
-     "sent": 219,
-     "delivered": 169,
-     "failed": 48,
+     "sent": 7,
+     "delivered": 6,
+     "failed": 1,
      "optouts": 0,
-     "blocked_tx": 38
+     "blocked_tx": 0
     }
    },
    "post_ticket": {
@@ -703,9 +706,9 @@
    }
   },
   "rules": {
-   "win": "Win: rule 2, the upsell with the highest take rate (Power Plan 62.5% vs Business Bible 14.7%). Rule 1 didn't apply: no send from Dec 21 clicked at 1.5x its campaign average.",
+   "win": "Win: rule 2, the upsell with the highest take rate (Power Plan 62.5% vs Business Bible 14.7%). Rule 1 didn't apply: no send from Dec 22 clicked at 1.5x its campaign average.",
    "watch": "Watch: Promote text failures 23.1% is the furthest past its red line (5%). Also over: Post-ticket text failures 11.9%, Bring Your Brother text failures 12.5%.",
-   "headline": "Headline: 0 new paid tickets on Dec 21 vs 0.3/day over the 7 days before it (below; 'in line' = within 20%)."
+   "headline": "Headline: 0 new paid tickets on Dec 22 vs 0.1/day over the 7 days before it (below; 'in line' = within 20%)."
   },
   "byb": {
    "claimed": 0,
@@ -1574,6 +1577,18 @@
   {
    "d": "2026-12-22",
    "tk": 0,
+   "tkr": 0.0,
+   "pp": 0,
+   "bb": 0,
+   "bbr": 0.0,
+   "br": 0,
+   "bpp": 0,
+   "cp": 0,
+   "cpn": 0
+  },
+  {
+   "d": "2026-12-23",
+   "tk": 0,
    "tkr": 0,
    "pp": 0,
    "bb": 0,
@@ -2217,7 +2232,7 @@
    "main_at": "2026-10-18T10:00:01.618Z",
    "ghl_sent": 29307,
    "delivered": 29173,
-   "opened": 9080,
+   "opened": 9085,
    "clicked": 180,
    "unsub": 66,
    "bounced": 133,
@@ -2908,7 +2923,7 @@
    "main_at": "2026-10-20T10:03:56.417Z",
    "ghl_sent": 24501,
    "delivered": 24403,
-   "opened": 8233,
+   "opened": 8236,
    "clicked": 106,
    "unsub": 32,
    "bounced": 97,
@@ -3538,7 +3553,7 @@
    "main_at": "2026-10-21T10:04:14.763Z",
    "ghl_sent": 23182,
    "delivered": 23081,
-   "opened": 7658,
+   "opened": 7659,
    "clicked": 78,
    "unsub": 27,
    "bounced": 97,
@@ -4163,7 +4178,7 @@
    "main_at": "2026-10-22T10:04:17.365Z",
    "ghl_sent": 23170,
    "delivered": 23075,
-   "opened": 7729,
+   "opened": 7730,
    "clicked": 68,
    "unsub": 45,
    "bounced": 93,
@@ -9862,6 +9877,15 @@
     ],
     "2026-12-22": [
      2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "2026-12-23": [
+     1,
      0,
      0,
      0,
@@ -15678,7 +15702,7 @@
    "main_at": "2026-11-25T11:00:01.682Z",
    "ghl_sent": 22348,
    "delivered": 22171,
-   "opened": 6765,
+   "opened": 6767,
    "clicked": 57,
    "unsub": 50,
    "bounced": 144,
@@ -16045,7 +16069,7 @@
    "main_at": "2026-11-26T11:00:01.533Z",
    "ghl_sent": 22328,
    "delivered": 22186,
-   "opened": 6698,
+   "opened": 6702,
    "clicked": 49,
    "unsub": 53,
    "bounced": 141,
@@ -16398,7 +16422,7 @@
    "main_at": "2026-11-27T11:00:01.688Z",
    "ghl_sent": 22312,
    "delivered": 22162,
-   "opened": 6308,
+   "opened": 6310,
    "clicked": 51,
    "unsub": 46,
    "bounced": 149,
@@ -16737,7 +16761,7 @@
    "main_at": "2026-11-28T11:00:01.628Z",
    "ghl_sent": 22299,
    "delivered": 22156,
-   "opened": 6686,
+   "opened": 6687,
    "clicked": 56,
    "unsub": 58,
    "bounced": 137,
@@ -17077,7 +17101,7 @@
    "main_at": "2026-11-29T11:00:01.675Z",
    "ghl_sent": 22275,
    "delivered": 22139,
-   "opened": 6332,
+   "opened": 6333,
    "clicked": 62,
    "unsub": 63,
    "bounced": 136,
@@ -17455,7 +17479,7 @@
    "main_at": "2026-11-30T11:00:01.536Z",
    "ghl_sent": 22250,
    "delivered": 22081,
-   "opened": 6520,
+   "opened": 6522,
    "clicked": 58,
    "unsub": 72,
    "bounced": 143,
@@ -17757,7 +17781,7 @@
    "main_at": "2026-12-01T11:00:01.551Z",
    "ghl_sent": 22213,
    "delivered": 22052,
-   "opened": 6604,
+   "opened": 6605,
    "clicked": 93,
    "unsub": 71,
    "bounced": 141,
@@ -18770,7 +18794,7 @@
    "main_at": "2026-12-21T02:17:12.030Z",
    "ghl_sent": 26013,
    "delivered": 25906,
-   "opened": 8639,
+   "opened": 8644,
    "clicked": 141,
    "unsub": 41,
    "bounced": 100,
@@ -18814,6 +18838,9 @@
   "Plan may be out of date — 1.03 Emails Email - Dec 1 Ticket Holder was due Tue Dec 1, 11:30am ET but no sends showed up",
   "Plan may be out of date — 1.04 Texts SMS 22 - Dec 1 (wc-day51) was due Tue Dec 1, 12:30pm ET but no sends showed up",
   "Plan may be out of date — an email \"I'm doing this for my family.\" was sent 48,470 times but isn't in the plan",
+  "Plan may be out of date — an email \"The most expensive thing you can't see.\" was sent 10,483 times but isn't in the plan",
+  "Plan may be out of date — an email \"What did your Mirror expose?\" was sent 308 times but isn't in the plan",
+  "Plan may be out of date — an email \"What your wife can see that you can't.\" was sent 91 times but isn't in the plan",
   "WC6 workflow that doesn't fit the naming rules, not counted: 1.0 - WC6 Replay Seg 1 WC6 Ticket Holders Email (Dec 19)",
   "WC6 workflow that doesn't fit the naming rules, not counted: 1.1 - WC6 Replay Seg 1 WC6 Ticket Holders Text (Dec 19)",
   "WC6 workflow that doesn't fit the naming rules, not counted: 1.10 - WC6 Replay Dec 20 - Jan 2 - Seg 2 Text",
