@@ -1,7 +1,7 @@
 {
- "date": "2026-12-23",
- "as_of": "Dec 23, 10:21pm ET",
- "yesterday": "2026-12-22",
+ "date": "2026-12-24",
+ "as_of": "Dec 24, 7:32am ET",
+ "yesterday": "2026-12-23",
  "ticket_holders": {
   "total": 339,
   "paid": 265,
@@ -19,29 +19,23 @@
  "promote": {
   "yesterday": {
    "email": {
-    "sent": 993,
-    "emails": 9
+    "sent": 1,
+    "emails": 1
    },
-   "sms": {
-    "sent": 7,
-    "delivered": 6,
-    "failed": 1,
-    "optouts": 0,
-    "blocked_tx": 0
-   }
+   "sms": {}
   },
   "to_date": {
    "email": {
-    "sent": 883867,
+    "sent": 883868,
     "emails": 42,
     "whole": 42,
-    "rated": 883867,
-    "delivered": 874278,
-    "opened": 273512,
+    "rated": 883868,
+    "delivered": 874280,
+    "opened": 273535,
     "clicked": 2526,
-    "unsub": 1524,
+    "unsub": 1525,
     "bounced": 4763,
-    "ghl_sent": 885378
+    "ghl_sent": 885379
    },
    "sms": {
     "sent": 155152,
@@ -64,7 +58,7 @@
     "whole": 25,
     "rated": 3427,
     "delivered": 3446,
-    "opened": 1683,
+    "opened": 1684,
     "clicked": 79,
     "unsub": 1,
     "bounced": 0,
